@@ -1,0 +1,6332 @@
+[
+{
+"id": "01A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 4,
+"q": "Rigiditatea dielectricilor reprezintă calitatea unui izolator de a rezista la:",
+"opts": [
+"O sarcină electrică mare.",
+"Un flux electric mare.",
+"Un câmp electric mare.",
+"O inducţie electrică mare."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 4,
+"q": "Ce sunt materialele conductoare?",
+"opts": [
+"Materiale ce conţin în structura lor electroni liberi care se pot deplasa în interior.",
+"Materiale care permit deplasarea electronilor numai în condiţii speciale.",
+"Metale, electroliţi şi uleiuri minerale.",
+"Nici unul din răspunsurile precedente nu este corect."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "04B11L",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 4,
+"q": "Ce curent circulă printr-o rezistenţă de 10 kΩ când la capetele acesteia se aplică o tensiune continuă de 15 V:",
+"opts": [
+"150mA.",
+"15mA.",
+"1,5mA.",
+"0,15mA"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05B11L",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 4,
+"q": "Ce curent circulă printr-o rezistenţă de 1 kΩ când la capetele acesteia se aplică o tensiune continuă de 15 V:",
+"opts": [
+"150mA.",
+"15mA.",
+"1,5mA.",
+"0,15mA"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06B11",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 4,
+"q": "Diferenţa de potenţial de la capetele unui conductor prin care circulă curent electric se numeşte:",
+"opts": [
+"Inducţie electromagnetică.",
+"Rezistivitate.",
+"Tensiune electrică.",
+"tensiune magnetomotoare."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "07A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 4,
+"q": "Ce este curentul electric?",
+"opts": [
+"Diferenţa de potenţial între capetele unui conductor.",
+"Transportul electronilor liberi printr-un conductor.",
+"Capacitatea unei baterii de a elibera energie electrică.",
+"Nici unul din răspunsurile precedente nu este adevărat."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "08A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 4,
+"q": "Cum se numeşte unitatea de măsură pentru tensiunea electrică?",
+"opts": [
+"Amper.",
+"Volt.",
+"Henry.",
+"Farad."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "09A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 5,
+"q": "Care mărime electrică se măsoară în Watt?",
+"opts": [
+"Energia.",
+"Puterea.",
+"Capacitatea.",
+"Lucrul mecanic."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "10B11",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 5,
+"q": "Câtă energie electrică consumă un receptor cu puterea absorbită de 200 W care funcţionează continuu 5 ore?",
+"opts": [
+"1500 Vah.",
+"1 kWh.",
+"2000 Wh.",
+"437 J."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "21A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 6,
+"q": "Dublarea tensiunii la bornele unei rezistenţe va produce o putere disipată:",
+"opts": [
+"De 1,41 ori mai mare.",
+"De 2 ori mai mare.",
+"De 3 ori mai mare.",
+".De 4 ori mai mare."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "22A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 6,
+"q": "Dacă tensiunea la bornele unui rezistor se menţine constantă, dar rezistenţa sa creşte de două ori, cum se modifică puterea disipată?",
+"opts": [
+"Se dublează.",
+"Rămâne aceiaşi.",
+"Se înjumătăţeşte.",
+"Scade de 1,41 ori."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "23B11K",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 6,
+"q": "Un bec de 100 W pentru tensiunea de 100V este alimentat printr-o rezistenţă serie de la o sursă ideală de 200V. Ce valoare trebue să aibă această rezistenţa pentru ca becul să funcţioneze în regimul său nominal?",
+"opts": [
+"70Ω",
+"100Ω",
+"140Ω",
+"200Ω"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "24B11K",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 6,
+"q": "Un bec de 50 W pentru tensiunea de 100V este alimentat printr-o rezistenţă serie de la o sursă ideală de 200V. Ce valoare trebue să aibă această rezistenţa pentruca becul să funcţioneze în regimul său nominal?",
+"opts": [
+"70Ω",
+"100Ω",
+"140Ω",
+"200Ω"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "25B11K",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 6,
+"q": "Un bec de 200 W pentru tensiunea de 100V este alimentat printr-o rezistenţă serie de la o sursă ideală de 200V. Ce valoare trebue să aibă această rezistenţa pentru ca becul să funcţioneze în regimul său nominal?",
+"opts": [
+"50Ω",
+"100Ω",
+"150Ω",
+"200Ω"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "28A11L",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 7,
+"q": "Pentru ce curent care parcurge o rezistenţă de 100Ω se realizează o putere disipată de 100 W?",
+"opts": [
+"0,125A",
+"0,25A",
+"0,5A",
+"1A"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "30B11L",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 7,
+"q": "Pentru ce curent care parcurge o rezistenţă de 500Ω se realizează o putere disipată de 5 W?",
+"opts": [
+"0,1A",
+"0,125A",
+"0,15A",
+"0,2A"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "31B11L",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 7,
+"q": "Pentru ce tensiune aplicată la bornele unei rezistenţe de 100Ω puterea disipată de aceasta este de 100 W?",
+"opts": [
+"50V",
+"100V",
+"150V",
+"200V"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "34A11M",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 7,
+"q": "Un bec de 100 W pentru tensiunea de 100V este alimentat printr-o rezistenţă serie de la o sursă ideală de 200V. Ce putere se disipă pe această rezistenţa dacă becul funcţioneză în regimul său nominal?",
+"opts": [
+"10 W",
+"50 W",
+"75 W",
+"100 W"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "35B11M",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 8,
+"q": "Un bec de 25 W pentru tensiunea de 10V este alimentat printr-o rezistenţă serie de la o sursă ideală de 30V. Ce putere se disipă pe această rezistenţa dacă becul funcţioneză în regimul său nominal?",
+"opts": [
+"10 W",
+"50 W",
+"75 W",
+"100 W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "36B11M",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 8,
+"q": "Un bec de 100 W pentru tensiunea de 100V este alimentat printr-o rezistenţă serie de la o sursă ideală de 300V. Ce putere se disipă pe această rezistenţa dacă becul funcţioneză în regimul său nominal?",
+"opts": [
+"50 W",
+"100 W",
+"150 W",
+"200 W"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "37A11M",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 8,
+"q": "Un bec de 75 W pentru tensiunea de 10V este alimentat printr-o rezistenţă serie de la o sursă ideală de 20V. Ce putere se disipă pe această rezistenţa dacă becul funcţioneză în regimul său nominal?",
+"opts": [
+"10 W",
+"50 W",
+"75 W",
+"100 W"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "38B11M",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 8,
+"q": "Un bec de 10 W pentru tensiunea de 10V este alimentat printr-o rezistenţă serie de la o sursă ideală de 60V. Ce putere se disipă pe această rezistenţa dacă becul funcţioneză în regimul său nominal?",
+"opts": [
+"10 W",
+"50 W",
+"75 W",
+"100 W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "39B11M",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 8,
+"q": "Două rezistenţe (R1=10Ω şi R2=50Ω) sunt legate în paralel şi alimentate împreună de la o sursă cu rezistenţa internă Ri=50Ω. Dacă puterea disipată de R1 este P1=10 W, cât este puterea P2 disipată de rezistenţa R2 ?",
+"opts": [
+"P2=1 W",
+"P2=2 W",
+"P2=5 W",
+"P2=10 W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "40B11M",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 8,
+"q": "Două rezistenţe (R1=10Ω şi R2=20Ω) sunt legate în paralel şi alimentate împreună de la o sursă cu rezistenţa internă Ri=150Ω. Dacă puterea disipată de R1 este P1=10 W, cât este puterea P2 disipată de rezistenţa R2 ?",
+"opts": [
+"P2=1 W",
+"P2=2 W",
+"P2=5 W",
+"P2=10 W"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "43B11M",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 9,
+"q": "Două rezistenţe (R1=100Ω şi R2=50Ω) sunt legate în paralel şi alimentate împreună de la o sursă cu rezistenţa internă Ri=100Ω. Dacă puterea disipată de R1 este P1=1 W, cât este puterea P2 disipată de rezistenţa R2 ?",
+"opts": [
+"P2=1 W",
+"P2=2 W",
+"P2=5 W",
+"P2=10 W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "44A11",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 9,
+"q": "Cum se numeşte cea mai mică tensiune care provoacă trecerea unui curent electric printr-un izolator?",
+"opts": [
+"Tensiunea de avalanşă.",
+"Tensiunea anodică.",
+"Tensiunea de străpungere.",
+"Tensiunea de Zenner."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "45B11N",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 9,
+"q": "Două rezistenţe (R1=100Ω şi R2=50Ω) sunt legate în paralel şi alimentate împreună de la o sursă ideală.Dacă prin R1 circulă un curent I1=0,1A, cât este curentul I2 prin R2?",
+"opts": [
+"I2=0,1A",
+"I2=0,2A",
+"I2=0,3A",
+"I2=0,4A"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "46B11N",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 9,
+"q": "Două rezistenţe (R1=150Ω şi R2=50Ω) sunt legate în paralel şi alimentate împreună de la o sursă ideală.Dacă prin R1 circulă un curent I1=0,1A, cât este curentul I2 prin R2?",
+"opts": [
+"I2=0,1A",
+"I2=0,2A",
+"I2=0,3A",
+"I2=0,4A"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "47B11N",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 9,
+"q": "Două rezistenţe (R1=100Ω şi R2=400Ω) sunt legate în paralel şi alimentate împreună de la o sursă ideală.Dacă prin R1 circulă un curent I1=0,4A, cât este curentul I2 prin R2?",
+"opts": [
+"I2=0,1A",
+"I2=0,2A",
+"I2=0,3A",
+"I2=0,4A"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "48B11N",
+"diff": "B",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 9,
+"q": "Două rezistenţe (R1=50Ω şi R2=150Ω) sunt legate în paralel şi alimentate împreună de la o sursă ideală.Dacă prin R1 circulă un curent I1=0,6A, cât este curentul I2 prin R2?",
+"opts": [
+"I2=0,1A",
+"I2=0,2A",
+"I2=0,3A",
+"I2=0,4A"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "57A11R",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 10,
+"q": "Câţi micro Amperi corespund unui curent de 0,00002A?",
+"opts": [
+"0,2μA",
+"2μA",
+"20μA",
+"200μA"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "58A11R",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 10,
+"q": "Câţi micro Amperi corespund unui curent de 0,0002 mA?",
+"opts": [
+"0,2μA",
+"2μA",
+"20μA",
+"200μA"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "59A11R",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 10,
+"q": "Câţi Amperi corespund unui curent de 2mA?",
+"opts": [
+"0,0002A",
+"0.002A",
+"0.02A",
+"0,2A"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "60A11R",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 10,
+"q": "Câţi Amperi corespund unui curent de 200μA?",
+"opts": [
+"0,0002A",
+"0.002A",
+"0.02A",
+"0,2A"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "61A11S",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 11,
+"q": "Câţi Volţi corespund unei tensiuni de 100μV?",
+"opts": [
+"0,000001V",
+"0,00001V",
+"0,0001V",
+"0,001V"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "62A11S",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 11,
+"q": "Câţi Volţi corespund unei tensiuni de 10μV?",
+"opts": [
+"0,000001V",
+"0,00001V",
+"0,0001V",
+"0,001V"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "63A11S",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 11,
+"q": "Câţi Volţi corespund unei tensiuni de 1μV?",
+"opts": [
+"0,000001V",
+"0,00001V",
+"0,0001V",
+"0,001V"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "64A11S",
+"diff": "A",
+"ch": 1,
+"sub": 1,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CONDUCTIBILITATE",
+"page": 11,
+"q": "Câţi Volţi corespund unei tensiuni de 0,1mV?",
+"opts": [
+"0,000001V",
+"0,00001V",
+"0,0001V",
+"0,001V"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "01A12",
+"diff": "A",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 11,
+"q": "Capacitatea electrică a unei baterii reprezintă:",
+"opts": [
+"Produsul dintre curentul debitat pe o sarcină şi timpul cât acest curent poate fi debitat.",
+"Cantitatea de sarcină electrică dintr-un acumulator.",
+"Calitatea unei baterii de a acumula sarcină electrică.",
+"Proprietatea bateriei de a se comporta ca un condensator."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "03B12",
+"diff": "B",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 11,
+"q": "Tensiunea în sarcină la bornele unui acumulator:",
+"opts": [
+"Creşte cu creşterea rezistenţei interne.",
+"Scade cu creşterea rezistenţei interne.",
+"Este independentă de rezistenţa internă.",
+"Nici unul din răspunsurile precedente nu este corect."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "04B12",
+"diff": "B",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 11,
+"q": "Tensiunea la bornele unei surse electrice reale este egală cu tensiunea electromotoare atunci când:",
+"opts": [
+"Curentul debitat pe sarcină este nul.",
+"Curentul debitat pe sarcină este.mai mare decât valoarea optimă.",
+"Curentul debitat pe sarcină este mai mic decât valoarea optimă.",
+"Curentul debitat pe sarcină este egal cu valoarea optimă."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "05A12",
+"diff": "A",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 11,
+"q": "Care este unitatea de măsură a capacităţii unui acumulator?",
+"opts": [
+"Coulomb.",
+"Amperoră.",
+"Farad.",
+"Joulle."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06B12J",
+"diff": "B",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 12,
+"q": "Acumulatorul acid are tensiunea electromotoare de:",
+"opts": [
+"Aproximativ 0,6V",
+"Aproximativ 1,2 V.",
+"Aproximativ 1,5V.",
+"Aproximativ 2V."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "07B12J",
+"diff": "B",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 12,
+"q": "Acumulatorul alcalin are tensiunea electromotoare de:",
+"opts": [
+"Aproximativ 0,6V",
+"Aproximativ 1,2 V.",
+"Aproximativ 1,5V.",
+"Aproximativ 2V."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "08B12K",
+"diff": "B",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 12,
+"q": "Tensiunea la bornele unei baterii scade de la 9V la mersul în gol, până la 4,5V când debitează pe o sarcină de 10Ω. Cât este rezistenţa internă a bateriei Ri ?",
+"opts": [
+"Ri=0,45Ω.",
+"Ri=0,9Ω.",
+"Ri=4,5Ω.",
+"Ri=10Ω."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "12A12L",
+"diff": "A",
+"ch": 1,
+"sub": 2,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SURSE DE ELECTRICITATE",
+"page": 12,
+"q": "La bornele unei baterii de acumulatoare cu tensiunea electromotoare E şi cu rezistenţa internă Ri, se conectează o sarcină reglabilă Rs. Pentru ce valoare a acesteia se obţine puterea maximă pe sarcină?",
+"opts": [
+"Rs=Ri/2",
+"Rs=Ri",
+"Rs=2Ri",
+"Rs=4Ri"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01B13J",
+"diff": "B",
+"ch": 1,
+"sub": 3,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTRIC",
+"page": 13,
+"q": "Liniile de forţă ale câmpului electric produs de o sarcină electrică punctiformă pozitivă sunt dispuse:",
+"opts": [
+"Radial, îndreptate spre interior.",
+"Radial, îndreptate spre exterior.",
+"Circular, în sensul filetului \"dreapta\".",
+"Circular, în sensul filetului \"stânga\"."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "02B13J",
+"diff": "B",
+"ch": 1,
+"sub": 3,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTRIC",
+"page": 13,
+"q": "Liniile de forţă ale câmpului electric produs de o sarcină electrică punctiformă negaitivă sunt dispuse:",
+"opts": [
+"Radial, îndreptate spre interior.",
+"Radial, îndreptate spre exterior.",
+"Circular, în sensul filetului \"dreapta\".",
+"Circular, în sensul filetului \"stânga\"."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "05A13J",
+"diff": "A",
+"ch": 1,
+"sub": 3,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTRIC",
+"page": 14,
+"q": "În ce unităţi de măsură se exprimă energia stocată în câmp electrostatic?",
+"opts": [
+"Coulombi.",
+"Jouli.",
+"Waţi.",
+"Volţi."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06A13",
+"diff": "A",
+"ch": 1,
+"sub": 3,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTRIC",
+"page": 14,
+"q": "Cât este (aproximativ) permitivitatea dielectrică relativă a aerului?",
+"opts": [
+"μ=0,66",
+"μ=1",
+"μ=1,5",
+"μ=2"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "07A13J",
+"diff": "A",
+"ch": 1,
+"sub": 3,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTRIC",
+"page": 14,
+"q": "În ce unităţi de măsură se exprimă energia stocată într-un condensator?",
+"opts": [
+"Volţi.",
+"Coulombi.",
+"Waţi.",
+"Waţi.secundă"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "08A13J",
+"diff": "A",
+"ch": 1,
+"sub": 3,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTRIC",
+"page": 14,
+"q": "În ce unităţi de măsură se exprimă energia stocată într-un condensator?",
+"opts": [
+"Coulombi.",
+"Jouli.",
+"Waţi.",
+"Volţi."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01A14",
+"diff": "A",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 14,
+"q": "Câmpurile magnetice pot fi produse:",
+"opts": [
+"Numai de magneţi permanenţi.",
+"Numai de electromagneţi.",
+"De magneţi permanenţi şi electromagneţi.",
+"Nici unul din răspunsurile precedente nu este complect."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03B14",
+"diff": "B",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 14,
+"q": "Câmpul magnetic creat de o bobină are liniile de câmp:",
+"opts": [
+"închise.",
+"deschise.",
+"paralele.",
+"concurente."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "04B14",
+"diff": "B",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 14,
+"q": "Prin convenţie se consideră că sensul unei linii de câmp magnetic este dat de:",
+"opts": [
+"polul nord geografic.",
+"polul sud geografic.",
+"polul nord al acului magnetic.",
+". polul sud al acului magnetic."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "08B14",
+"diff": "B",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 15,
+"q": "Ce sens are câmpul magnetic în jurul unui conductor parcurs de curent continuu?",
+"opts": [
+"Acelaşi sens cu cel al curentului.",
+"Sens opus celui al curentului.",
+"Este omnidirecţional.",
+"Sensul este dat de regula burghiului."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "09B14",
+"diff": "B",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 15,
+"q": "De cine depinde intensitatea câmpului magnetic creat de circulaţia unui curent continuu I printr-un conductor cu rezistenţa R?",
+"opts": [
+"De raportul R/I.",
+"De raportul I/R.",
+"De produsul I.R.",
+"De curentul I."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "10A14J",
+"diff": "A",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 15,
+"q": "În ce unitate de măsură se exprimă energia stocată în câmp magnetic?",
+"opts": [
+"Coulomb.",
+"Joule.",
+"Watt.",
+"Volt."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "11A14",
+"diff": "A",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 15,
+"q": "Cât este (aproximativ) permeabilitatea magnetică relativă a aerului?",
+"opts": [
+"μr=0,66",
+"μr =1",
+"μr =1,5",
+"μr =2"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "12A14J",
+"diff": "A",
+"ch": 1,
+"sub": 4,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL MAGNETIC",
+"page": 15,
+"q": "În ce unităţi de măsură se exprimă energia stocată în câmp magnetic?",
+"opts": [
+"Volţi.",
+"Coulombi.",
+"Waţi.",
+"Waţi.secundă"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01B15",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 15,
+"q": "Undele electromagnetice sunt produse de:",
+"opts": [
+"variaţia unui câmp electromagnetic.",
+"acţiunea conjugată a unui magnet şi a unei bobine.",
+"un. câmp electric şi un câmp magnetic care au aceiaşi direcţie",
+".acţiunea independentă a unui câmp electric şi a unui câmp magnetic."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "03B15",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 16,
+"q": "O undă electromagnetică ce se propagă în spaţiul liber se caracterizează printr- un cîmp electric şi unul magnetic, care sunt:",
+"opts": [
+"În fază şi cu aceiaşi direcţie.",
+"În aceiaşi direcţie, dar în antifază.",
+"În aceiaşi direcţie, dar cu un defazaj arbitrar între ele.",
+"În fază şi perpendiculare unul pe celălalt."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "04B15J",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 16,
+"q": "Care dintre afirmaţiile care urmează caracterizează o undă radio polarizată vertical?",
+"opts": [
+"Câmpul electric este paralel cu suprafaţa pământului.",
+"Câmpul magnetic este perpendicular pe suprafaţa pământului.",
+"Câmpul electric este perpendicular pe suprafaţa pământului.",
+"Direcţia de propagare a undei este perpendiculară pe suprafaţa pământului."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05B15J",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 16,
+"q": "Care dintre afirmaţiile care urmează caracterizează o undă radio polarizată orizontal?",
+"opts": [
+"Câmpul electric este paralel cu suprafaţa pământului.",
+"Câmpul magnetic este paralel cu suprafaţa pământului.",
+"Câmpul electric este perpendicular pe suprafaţa pământului.",
+"Direcţia de propagare a undei este paralelă cu suprafaţa pământului."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "06B15J",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 16,
+"q": "Ce polarizare are o undă radio în cazul în care câmpul electric este perpendicular pe suprafaţa pământului?",
+"opts": [
+"Circulară.",
+"Orizontală",
+"Verticală.",
+"Eliptică."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "07B15J",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 16,
+"q": "Ce polarizare are o undă radio în cazul în care câmpul magnetic este paralel cu suprafaţa pământului?",
+"opts": [
+"Circulară.",
+"Orizontală",
+"Verticală.",
+"Eliptică."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "08B15J",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 16,
+"q": "Ce polarizare are o undă radio în cazul în care câmpul magnetic este perpendicular pe suprafaţa pământului?",
+"opts": [
+"Circulară.",
+"Orizontală",
+"Verticală.",
+"Eliptică."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "09B15J",
+"diff": "B",
+"ch": 1,
+"sub": 5,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "CÂMPUL ELECTROMAGNETIC",
+"page": 16,
+"q": "Ce polarizare are o undă radio în cazul în care câmpul electric este paralel cu suprafaţa pământului?",
+"opts": [
+"Circulară.",
+"Orizontală",
+"Verticală.",
+"Eliptică."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01A16",
+"diff": "A",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 17,
+"q": "Se ştie că la noi reţeaua \"casnică\" de alimentare electrică (monofazică) are tensiunea nominală de 220V. Aceasta este valorea sa:",
+"opts": [
+"Instantanee.",
+"Amplitudine.",
+"Eficace.",
+"Vârf la vârf."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05B16J",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 17,
+"q": "Cât este (aproximativ) valoarea \"de vârf\" (amplitudinea) Uv a unui semnal sinusoidal cu valoarea eficace Uef=1V.",
+"opts": [
+"Uv=0,7V",
+"Uv=1,41V",
+"Uv=1,83V",
+"Uv=2,28V"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06B16J",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 17,
+"q": "Cât este (aproximativ) valoarea \"de vârf\" (amplitudinea) Uv a unui semnal sinusoidal cu valoarea \"vârf la vârf\" Uvv=2V.",
+"opts": [
+"Uv=0.7V",
+"Uv=1V",
+"Uv=1,41V",
+"Uv=1,83V"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "07A16K",
+"diff": "A",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 17,
+"q": "Se ştie că la noi reţeaua de alimentare electrică are frecvenţa nominală F=50Hz. În acest caz cât este perioada T în mili secunde (ms)?",
+"opts": [
+"T=10ms",
+"T=20ms",
+"T=50ms",
+"T=100ms"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "08B16K",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 17,
+"q": "Cât este perioada T în mili secunde (ms) a unui semnal sinusoidal cu frecvenţa F=1kHz?",
+"opts": [
+"T=0,1ms",
+"T=1ms",
+"T=10ms",
+"T=100ms"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "09B16K",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 17,
+"q": "Cât este perioada T în micro secunde (μs) a unui semnal sinusoidal cu frecvenţa F=1kHz?",
+"opts": [
+"T=10μs",
+"T=100μs",
+"T=1000μs",
+"T=10.000μs"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "13B16L",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 18,
+"q": "Cât este frecvenţa F a unui semnal sinusoidal a cărui perioadă este T=1μs?",
+"opts": [
+"F=1kHz.",
+"F=10kHz.",
+"F=100kHz.",
+"F=1000kHz."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "14B16L",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 18,
+"q": "Cât este frecvenţa F a unui semnal sinusoidal a cărui perioadă este T=10μs?",
+"opts": [
+"F=1kHz.",
+"F=10kHz.",
+"F=100kHz.",
+"F=1000kHz."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "18A16L",
+"diff": "A",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 18,
+"q": "Cât este frecvenţa F a unui semnal sinusoidal a cărui perioadă este T=20ms (mili secunde)?",
+"opts": [
+"F=50Hz.",
+"F=100Hz.",
+"F=200Hz.",
+"F=500Hz."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "19A16L",
+"diff": "A",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 18,
+"q": "Cât este frecvenţa F a unui semnal sinusoidal a cărui perioadă este T=10ms (mili secunde)?",
+"opts": [
+"F=50Hz.",
+"F=100Hz.",
+"F=200Hz.",
+"F=500Hz."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "20B16L",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 18,
+"q": "Cât este frecvenţa F a unui semnal sinusoidal a cărui perioadă este T=2ms (mili secunde)?",
+"opts": [
+"F=50Hz.",
+"F=100Hz.",
+"F=200Hz.",
+"F=500Hz."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "23B16M",
+"diff": "B",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 19,
+"q": "Ce defazaj φ (în grade) este între două semnale sinusoidale de 50 Hz, dacă atunci când unul trece din semialternanţa pozitivă în cea negativă, celălalt trece din semialternanţa negativă în cea pozitivă?",
+"opts": [
+"φ=45 grade.",
+"φ=90 grade.",
+"φ=180 grade.",
+"φ=270 grade."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "36A16",
+"diff": "A",
+"ch": 1,
+"sub": 6,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE SINUSOIDALE",
+"page": 20,
+"q": "Ce se înţelege prin \"coeficient de distorsiuni armonice\" în cazul unui semnal sinusoidal?",
+"opts": [
+"Raportul între valoarea eficace a armonicelor pare şi cea a celor impare.",
+"Raportul între valoarea eficace a armonicelor impare şi cea a celor pare.",
+"Raportul între valoarea eficace a armonicelor şi valoarea eficace a fundamentalei.",
+"Raportul între valoarea eficace a armonicelor şi valoarea componentei de curent continuu."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "01A17",
+"diff": "A",
+"ch": 1,
+"sub": 7,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE NESINUSOIDALE, ZGOMOT",
+"page": 21,
+"q": "Semnalul din figura alăturată este cunoscut în mod obişnuit ca:",
+"opts": [
+"Semnal dreptunghiular.",
+"Semnal dinte de fierăstrău.",
+"Semnal triunghiular.",
+"\"Riplul\" unui redresor."
+],
+"ans": 2,
+"img": [
+"img/01A17.png"
+]
+},
+{
+"id": "02B17",
+"diff": "B",
+"ch": 1,
+"sub": 7,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE NESINUSOIDALE, ZGOMOT",
+"page": 21,
+"q": "Cum se numeşte semnalul periodic ne sinusoidal la care timpul de creştere şi cel de revenire diferă foarte mult intre ele şi nu are palier?",
+"opts": [
+"Dreptunghiular.",
+"trapezoidal",
+"Triunghiular.",
+"Dinte de fierăstrău"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "10B17",
+"diff": "B",
+"ch": 1,
+"sub": 7,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE NESINUSOIDALE, ZGOMOT",
+"page": 22,
+"q": "Ce fel de semnale generează baza de timp a osciloscoapelor?",
+"opts": [
+"Dreptunghiular.",
+"trapezoidal",
+"Triunghiular.",
+"Dinte de fierăstrău"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01A18",
+"diff": "A",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 22,
+"q": "Ce tip de modulaţie este prezentat în figura alăturată?",
+"opts": [
+"În amplitudine.",
+"În impulsuri.",
+"În fază.",
+"În frecvenţă."
+],
+"ans": 0,
+"img": [
+"img/01A18.png"
+]
+},
+{
+"id": "02B18J",
+"diff": "B",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 22,
+"q": "Care este lărgimea de bandă a unui semnal modulat în amplitudine (A3E) dacă semnalul modulator are frecvenţa maximă de 4kHz?",
+"opts": [
+"2kHz.",
+"4kHz.",
+"6kHz.",
+"8kHz."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "03B18J",
+"diff": "B",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 23,
+"q": "Care este lărgimea de bandă a unui semnal modulat în amplitudine (A3E) dacă semnalul modulator are frecvenţa maximă de 3kHz?",
+"opts": [
+"2kHz.",
+"4kHz.",
+"6kHz.",
+"8kHz."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "04B18J",
+"diff": "B",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 23,
+"q": "Care este lărgimea de bandă a unui semnal modulat în amplitudine (A3E) dacă semnalul modulator are frecvenţa maximă de 2kHz?",
+"opts": [
+"2kHz.",
+"4kHz.",
+"6kHz.",
+"8kHz."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "05A18K",
+"diff": "A",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 23,
+"q": "Cum se numeşte procedura în care amplitudinea, faza, sau frecvenţa unui semnal sinusoidal de RF este modificată proporţional cu un semnal de audio frecvenţă?",
+"opts": [
+"Modulaţie",
+"Interferenţă.",
+"Translare.",
+"Şiftare."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "06A18K",
+"diff": "A",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 23,
+"q": "Ce se înţelege prin \"modulaţie?",
+"opts": [
+"Procedura prin care parametrii unui semnal (purtător) sunt modificaţi pentru a transmite informatii.",
+"Procedura prin care un semnal de audio frecvenţă este însumat cu unul de frecvenţă mai mare.",
+"Procedura prin care un semnal de audio frecvenţă este însumat cu unul care poartă o informaţie.",
+"Procedura prin care este suprimată purtătoarea unui semnal complex DSB."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "07B18",
+"diff": "B",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 23,
+"q": "Ce particularităţi ale semnalului F3E îl recomandă pentru traficul local în VHF/UHF?",
+"opts": [
+"Inteligibilitate bună la semnale slabe.",
+"Fidelitate audio şi raport semnal/zgomot bune dacă nivelul semnalului este rezonabil.",
+"Nu este sensibil la schimbarea polarizării undelor din cauza reflexiilor de obstacole",
+"O foarte bună stabilitate de frecvenţă a semnalului purtător."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "10A18",
+"diff": "A",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 23,
+"q": "În ce tip de modulaţie anvelopa semnalului purtătoarei urmăreşte fidel amplitudinea semnalului modulator?",
+"opts": [
+"J3E",
+"G3E",
+"A3E",
+"G3E"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "12A18",
+"diff": "A",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 24,
+"q": "Care dintre următoarele emisiuni de amator ocupă banda cea mai îngustă?",
+"opts": [
+"Emisiuni MF cu bandă îngustă.",
+"Emisiuni cu modulaţie de fază.",
+"Emisiuni cu bandă laterală dublă.",
+"Emisiuni cu bandă laterală unică."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "13A18",
+"diff": "A",
+"ch": 1,
+"sub": 8,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "SEMNALE MODULATE",
+"page": 24,
+"q": "Ce componentă a spectrului unei emisiuni A3E este situată în centrul acestuia?",
+"opts": [
+"Banda laterală inferioară.",
+"Subpurtătoarea benzii laterate superioare.",
+"Tonul pilot pentru refacerea semnalului.",
+"Purtătoarea neatenuată."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01B19J",
+"diff": "B",
+"ch": 1,
+"sub": 9,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "PUTEREA ŞI ENERGIA",
+"page": 24,
+"q": "Ce curent consumă de la reţeaua de 220Vca un amplificator cu puterea utilă de 1100w şi cu un randament global de 50% ? (alegeţi valoarea cea mai apropiată de cea reală.",
+"opts": [
+"6A",
+"8A",
+"10A",
+"15A"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "02B19J",
+"diff": "B",
+"ch": 1,
+"sub": 9,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "PUTEREA ŞI ENERGIA",
+"page": 25,
+"q": "Ce curent consumă de la reţeaua de 220Vca un amplificator cu puterea utilă de 110w şi cu un randament global de 50% ? (alegeţi valoarea cea mai apropiată de cea reală.",
+"opts": [
+"I=0,6A",
+"I=0,8A",
+"I=1A",
+"I=1,5A"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03B19K",
+"diff": "B",
+"ch": 1,
+"sub": 9,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "PUTEREA ŞI ENERGIA",
+"page": 25,
+"q": "Dintre unităţile de măsură Joule (J) şi Wattsecundă (Ws), care se poate folosi pentru exprimarea energiei electrice?",
+"opts": [
+"Numai \"J\".",
+"Numai \"Ws\".",
+"Nici una.",
+"Oricare dintre ele."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "04B19K",
+"diff": "B",
+"ch": 1,
+"sub": 9,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "PUTEREA ŞI ENERGIA",
+"page": 25,
+"q": "Exprimaţi în Ws (Wattsecunde) o energie de 10J (Joulle).",
+"opts": [
+"0,47Ws.",
+"4,7Ws",
+"10Ws",
+"47Ws"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05B19K",
+"diff": "B",
+"ch": 1,
+"sub": 9,
+"chapter": "NOŢIUNI TEORETICE DE ELECTRICITATE, ELECTROMAGNETISM SI RADIO",
+"section": "PUTEREA ŞI ENERGIA",
+"page": 25,
+"q": "Exprimaţi în J (Joule) o energie de 10 Ws (Wattsecunde).",
+"opts": [
+"4,7J.",
+"10J.",
+"47J.",
+"470J."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01A21",
+"diff": "A",
+"ch": 2,
+"sub": 1,
+"chapter": "COMPONENTE",
+"section": "REZISTORUL",
+"page": 26,
+"q": "Care este funcţia principală a unui rezistor în montajele electronice?",
+"opts": [
+"Să stocheze sarcina electrică.",
+"Să prevină câmpul magnetic.",
+"Să adapteze o sarcină de impedanţă mică la un generator de impedanţă mare.",
+"Să limiteze curentul din circuit."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "02A21J",
+"diff": "A",
+"ch": 2,
+"sub": 1,
+"chapter": "COMPONENTE",
+"section": "REZISTORUL",
+"page": 26,
+"q": "Ce este un \"Ohm\"?",
+"opts": [
+"Unitatea fundamentală pentru admitanţă.",
+"Unitatea fundamentală pentru susceptanţă.",
+"Unitatea fundamentală pentru conductanţă.",
+"Unitatea fundamentală pentru rezistenţă."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "03A21J",
+"diff": "A",
+"ch": 2,
+"sub": 1,
+"chapter": "COMPONENTE",
+"section": "REZISTORUL",
+"page": 26,
+"q": "Care este unitatea fundamentală pentru măsurarea rezistenţei?",
+"opts": [
+"Amper.",
+"Volt",
+"Joule.",
+"Ohm."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "04B21",
+"diff": "B",
+"ch": 2,
+"sub": 1,
+"chapter": "COMPONENTE",
+"section": "REZISTORUL",
+"page": 26,
+"q": "Ce influenţă are creşterea temperaturii ambiante aupra rezistenţei rezistoarelor?",
+"opts": [
+"Totdeauna creşte cu temperatura.",
+"Scade sau creşte în funcţie de coeficientul respectiv de tenperatură.",
+"Totdeauna scade cu temperatura.",
+"Totdeauna creşte cu temperatura la cele bobinate şi scade cu temperatura la cele chimice."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "13B21L",
+"diff": "B",
+"ch": 2,
+"sub": 1,
+"chapter": "COMPONENTE",
+"section": "REZISTORUL",
+"page": 27,
+"q": "Ce tip de potenţiometru este recomandabil pentru reglajul curentului?",
+"opts": [
+"Logaritmic.",
+"Exponenţial.",
+"Liniar.",
+"Invers logaritmic."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "14B21L",
+"diff": "B",
+"ch": 2,
+"sub": 1,
+"chapter": "COMPONENTE",
+"section": "REZISTORUL",
+"page": 27,
+"q": "Ce tip de potenţiometru este recomandabil pentru reglajul tensiunii?",
+"opts": [
+"Liniar.",
+"Invers logaritmic.",
+"Logaritmic.",
+"Exponenţial."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "15B21L",
+"diff": "B",
+"ch": 2,
+"sub": 1,
+"chapter": "COMPONENTE",
+"section": "REZISTORUL",
+"page": 27,
+"q": "Ce tip de potenţiometru este recomandabil pentru reglajul volumului în audiofrecvenţă?",
+"opts": [
+"Logaritmic.",
+"Exponenţial.",
+"Liniar.",
+"Invers logaritmic."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "05A22K",
+"diff": "A",
+"ch": 2,
+"sub": 2,
+"chapter": "COMPONENTE",
+"section": "CONDENSATORUL",
+"page": 28,
+"q": "Ce componentă se oate folosi în circuit pentru stocarea energiei în câmp electrostatic?",
+"opts": [
+"Un transformator de curent.",
+"Un transformator de tensiune.",
+"Un condensator.",
+"Un inductor \" de Leyda\"."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "06A22K",
+"diff": "A",
+"ch": 2,
+"sub": 2,
+"chapter": "COMPONENTE",
+"section": "CONDENSATORUL",
+"page": 28,
+"q": "În ce unităţi se măsoară energia acumulată într-un condesator?",
+"opts": [
+"Coulomb.",
+"Watt.",
+"Volt.",
+"Joule"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "07A22L",
+"diff": "A",
+"ch": 2,
+"sub": 2,
+"chapter": "COMPONENTE",
+"section": "CONDENSATORUL",
+"page": 28,
+"q": "Ce este Faradul?",
+"opts": [
+"Unitatea fundamentală pentru măsurarea susceptanţei.",
+"Unitatea fundamentală pentru măsurarea admitanţei.",
+"Unitatea fundamentală pentru măsurarea capacităţii condensatoarelor.",
+"Unitatea fundamentală pentru măsurarea capacităţii acumulatoarelor."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "08A22L",
+"diff": "A",
+"ch": 2,
+"sub": 2,
+"chapter": "COMPONENTE",
+"section": "CONDENSATORUL",
+"page": 29,
+"q": "Care este unitatea fundamentală pentru măsurarea capacităţii condensatoarelor?",
+"opts": [
+"Coulomb.",
+"Joule.",
+"Farad.",
+"Erg."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "12B22",
+"diff": "B",
+"ch": 2,
+"sub": 2,
+"chapter": "COMPONENTE",
+"section": "CONDENSATORUL",
+"page": 29,
+"q": "Două condensatoare electrolitice de acelaşi tip şi cu aceiaşi capacitate sunt legate în serie pentru a forma o baterie cu tensiunea de lucru mai mare. Dacă ansamblul este conectat la o sursă de curent continuu,în ce relaţie se vor găsi tensiunile la bornele condensatoarelor?",
+"opts": [
+"Cele două tensiuni vor fi totdeauna egale.",
+"Tensiunea va fi mai mare la bornele condensatorului cu pierderi mai mici.",
+"Tensiunea va fi mai mare la bornele condensatorului cu pierderi mai mari.",
+"Tensiunea va fi mai mare la bornele condensatorului conectat spre borna pozitivă a sursei."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01B23",
+"diff": "B",
+"ch": 2,
+"sub": 3,
+"chapter": "COMPONENTE",
+"section": "BOBINA",
+"page": 29,
+"q": "Ce modificări suferă inductanţa L a unei bobine cilindrice fără miez, atunci când i se montează un ecran din aluminiu?",
+"opts": [
+"Dacă distanţa ecran-bobină este sub cea critică L creşte, iar în caz contrar scade.",
+"Dacă distanţa ecran-bobină este sub cea critică L creşte.",
+"Totdeauna inductanţa creşte.",
+"Totdeauna inductanţa scade."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "02B23J",
+"diff": "B",
+"ch": 2,
+"sub": 3,
+"chapter": "COMPONENTE",
+"section": "BOBINA",
+"page": 30,
+"q": "Inductanţa unui circuit oscilant acordat pe 7MHz este realizată pe un tor de ferită ideal folosind w=10spire. Dacă se foloseşte acelaşi condensator şi acelaşi miez, ce număr de spire este necesar pentru a obţine acordul pe 14MHz?",
+"opts": [
+"w=5spire.",
+"w=0,7x10=7spire",
+"w=20spire",
+"w=10x1,4=14spire"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "03B23J",
+"diff": "B",
+"ch": 2,
+"sub": 3,
+"chapter": "COMPONENTE",
+"section": "BOBINA",
+"page": 30,
+"q": "Inductanţa unui circuit oscilant acordat pe 7MHz este realizată pe un tor de ferită ideal folosind w=10spire. Dacă se foloseşte acelaşi condensator şi acelaşi miez, ce număr de spire este necesar pentru a obţine acordul pe 3,5MHz?",
+"opts": [
+"w=5spire.",
+"w=0,7x10=7spire",
+"w=20spire",
+"w=10x1,4=14spire"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "04B23J",
+"diff": "B",
+"ch": 2,
+"sub": 3,
+"chapter": "COMPONENTE",
+"section": "BOBINA",
+"page": 30,
+"q": "Inductanţa unui circuit oscilant acordat pe 7MHz este realizată pe un tor de ferită ideal folosind w=12spire. Dacă se foloseşte acelaşi condensator şi acelaşi miez, ce număr de spire este necesar pentru a obţine acordul pe 21MHz?",
+"opts": [
+"w=4spire.",
+"w=0,58x12=7spire",
+"w=9spire",
+"w=1.73x12=21spire"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "05B23J",
+"diff": "B",
+"ch": 2,
+"sub": 3,
+"chapter": "COMPONENTE",
+"section": "BOBINA",
+"page": 30,
+"q": "Inductanţa unui circuit oscilant acordat pe 30MHz este realizată pe un tor de ferită ideal folosind w=6spire. Dacă se foloseşte acelaşi condensator şi acelaşi miez, ce număr de spire este necesar pentru a obţine acordul pe 10MHz?",
+"opts": [
+"w=9spire.",
+"w=0,58x6=3.5spire",
+"w=18spire",
+"w=1.73x6=10,4spire"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "08B23L",
+"diff": "B",
+"ch": 2,
+"sub": 3,
+"chapter": "COMPONENTE",
+"section": "BOBINA",
+"page": 30,
+"q": "Cine este parametrul \"AL\" la un miez toroidat din ferită?",
+"opts": [
+"Secţiunea transversală a miezului.",
+"Factorul de inductanţă al miezului.",
+"Factorul de formă al bobinajului.",
+"Coeficientul de scăpări al miezului."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01B24",
+"diff": "B",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 33,
+"q": "Un amplificator audio de ieşire necesită o impedanţă de sarcină (optimă) de 4000Ω. Pentru a-l conecta la o cascå de 40Ω se foloseşte un transformator de adaptare coborâtor. Ce valoare trebuie să aibă raportul între numărul de spire al înfăşurărilor sale?",
+"opts": [
+"8:1",
+"10:1",
+"40:1",
+"100:1"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "02B24L",
+"diff": "B",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 33,
+"q": "Un transformator ideal conectat la reţeaua de 220V alimentează în secundar filamentul unui tub electronic care consumă 150 W la 5V. Ce putere se consumă de la reţea?",
+"opts": [
+"37,5 W.",
+"75 W",
+"150 W",
+"300 W"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03B24L",
+"diff": "B",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 33,
+"q": "Un transformator ideal conectat la reţeaua de 220V alimentează în secundar filamentul unui tub electronic care consumă 75 W la 10V. Ce putere se consumă de la reţea?",
+"opts": [
+"37,5 W.",
+"75 W",
+"150 W",
+"300 W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "04B24L",
+"diff": "B",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 34,
+"q": "Un transformator ideal conectat la reţeaua de 220V alimentează în secundar filamentul unui tub electronic care consumă 300 W la 5V. Ce putere se consumă de la reţea?",
+"opts": [
+"37,5 W.",
+"75 W",
+"150 W",
+"300 W"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "05B24L",
+"diff": "B",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 34,
+"q": "Un transformator ideal conectat la reţeaua de 220V alimentează în secundar filamentul unui tub electronic care consumă 37,5 W la 12,5V. Ce putere se consumă de la reţea?",
+"opts": [
+"37,5 W.",
+"75 W",
+"150 W",
+"300 W"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "06B24L",
+"diff": "B",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 34,
+"q": "Un transformator ideal conectat la reţeaua de 220V alimentează în secundar filamentul unui tub electronic care consumă 150 W la 12V. Ce putere se consumă de la reţea?",
+"opts": [
+"37,5 W.",
+"75 W",
+"150 W",
+"300 W"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "19A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 35,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu 100 spire. Cât este tensiunea secundară de mers în gol?",
+"opts": [
+"5V.",
+"10V",
+"15V",
+"20V"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "20A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 35,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu 50 spire. Cât este tensiunea secundară de mers în gol?",
+"opts": [
+"5V.",
+"10V",
+"15V",
+"20V"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "21A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 36,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu 200 spire. Cât este tensiunea secundară de mers în gol?",
+"opts": [
+"5V.",
+"10V",
+"15V",
+"20V"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "22A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 36,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu 150 spire. Cât este tensiunea secundară de mers în gol?",
+"opts": [
+"5V.",
+"10V",
+"15V",
+"20V"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "23A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 36,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu tensiunea de mers în gol de 10V. Cât este numărul de spire din secundar?",
+"opts": [
+"50spire.",
+"100spire.",
+"150spire.",
+"200spire"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "24A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 36,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu tensiunea de mers în gol de 5V. Cât este numărul de spire din secundar?",
+"opts": [
+"50spire.",
+"100spire.",
+"150spire.",
+"200spire"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "25A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 36,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu tensiunea de mers în gol de 15V. Cât este numărul de spire din secundar?",
+"opts": [
+"50spire.",
+"100spire.",
+"150spire.",
+"200spire"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "26A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 36,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu tensiunea de mers în gol de 20V. Cât este numărul de spire din secundar?",
+"opts": [
+"50spire.",
+"100spire.",
+"150spire.",
+"200spire"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "27A24R",
+"diff": "A",
+"ch": 2,
+"sub": 4,
+"chapter": "COMPONENTE",
+"section": "TRANSFORMATORUL – APLICATIE SI UTILIZARE",
+"page": 36,
+"q": "Un transformator ideal conectat la o reţea de 200Vca este compus dintr-un primar cu 2000 spire şi un secundar cu tensiunea de mers în gol de 500V. Cât este numărul de spire din secundar?",
+"opts": [
+"2500spire.",
+"3500spire.",
+"4500spire.",
+"5000spire"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01B25J",
+"diff": "B",
+"ch": 2,
+"sub": 5,
+"chapter": "COMPONENTE",
+"section": "DIODA",
+"page": 36,
+"q": "Care este principala curbă caracteristică a unei diode Zener?",
+"opts": [
+"Caracteristica de curent intrare/ieşire.",
+"Caracteristica tensiune/ curent în regim de blocare.",
+"Caracteriostica tensiune/ curent în regim de conducţie.",
+"Caracteristica temperatură/ curent de stabilizare."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "02B25J",
+"diff": "B",
+"ch": 2,
+"sub": 5,
+"chapter": "COMPONENTE",
+"section": "DIODA",
+"page": 37,
+"q": "Pentru ce domeniu de tensiuni stabilizate se produc cele mai multe tipuri de diode zener?",
+"opts": [
+"1,2÷5,6V",
+"1,2÷7V",
+"2,4÷200V",
+"3÷2000V"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05A25L",
+"diff": "A",
+"ch": 2,
+"sub": 5,
+"chapter": "COMPONENTE",
+"section": "DIODA",
+"page": 37,
+"q": "Ce tip de diodă este conceput special pentru a fi folosit ca o capacitate controlată electronic?",
+"opts": [
+"Dioda tunnel.",
+"Dioda varicap.",
+"Dioda Plessey.",
+"Dioda Shotky."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06A25L",
+"diff": "A",
+"ch": 2,
+"sub": 5,
+"chapter": "COMPONENTE",
+"section": "DIODA",
+"page": 37,
+"q": "Cum trebuie polarizată dioda varicap pentru a folosi la acordul circuitelor rezonante?",
+"opts": [
+"În curent continuu numai în sensul de blocaj.",
+"În curent continuu numai în sensul de conducţie.",
+"În curent continuu, atât în sensul de blocaj cât şi în sensul de conducţie.",
+"Numai prin autopolarizare în semnal de RF."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "08B25",
+"diff": "B",
+"ch": 2,
+"sub": 5,
+"chapter": "COMPONENTE",
+"section": "DIODA",
+"page": 37,
+"q": "Care este aplicaţia cea mai răspândită pentru diodele \"cu contact punctiform\"?",
+"opts": [
+"Ca surse de curent constant stabilizate termic.",
+"În detectoare de RF la nivel mic.",
+"În redresoarele de tensiuni foarte mari şi curenţi mici.",
+"Ca surse de tensiune constantă stabilizate termic."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "12B25N",
+"diff": "B",
+"ch": 2,
+"sub": 5,
+"chapter": "COMPONENTE",
+"section": "DIODA",
+"page": 38,
+"q": "Care dintre regimurile care urmează este cel mai apropiat de regimul de funcţionare al majoritătii tipurilor de diode LED?",
+"opts": [
+"60V/20mA.",
+"5V/50mA.",
+"1,7V/20mA.",
+"0,7V/60mA."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "13B25N",
+"diff": "B",
+"ch": 2,
+"sub": 5,
+"chapter": "COMPONENTE",
+"section": "DIODA",
+"page": 38,
+"q": "Ce tip de polarizare necesită o diodă LED pentru a produce luminescenţă?",
+"opts": [
+"Numai În sensul de conducţie.",
+"Numai în sensul de blocare.",
+"În ambele sensuri.",
+"Nu necesită polarizare."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "01A26",
+"diff": "A",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 38,
+"q": "Circuitul prezentat în figură reprezintă schema de conectare a unui tranzistor bipolar cu:",
+"opts": [
+"Colector comun.",
+"Bază comună.",
+"Emitor comun.",
+"Drena comună."
+],
+"ans": 2,
+"img": [
+"img/01A26.png"
+]
+},
+{
+"id": "02A26",
+"diff": "A",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 38,
+"q": "Precizaţi ce schemă de conectare este folosită pentru tranzistorul cu efect de câmp în figura alăturată:",
+"opts": [
+"Cu grilă(poartă) comună.",
+"Cu bază comună.",
+"Cu sursă comună.",
+"Cu emitor comun."
+],
+"ans": 0,
+"img": [
+"img/02A26.png"
+]
+},
+{
+"id": "03B26",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 39,
+"q": "Ce conexiune s-a folosit pentru conectarea tranzistorului din amplificatorul reprezentat în figură?",
+"opts": [
+"Cu poartă comună.",
+"Cu colector comun.",
+"Cu drenă comună.",
+"Cu baza comună."
+],
+"ans": 1,
+"img": [
+"img/03B26.png"
+]
+},
+{
+"id": "04B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 39,
+"q": "Care din simbolurile din figură reprezintă un tranzistor JFET cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/04B26J.png"
+]
+},
+{
+"id": "05B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 39,
+"q": "Care din simbolurile din figură reprezintă un tranzistor JFET cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2,
+"img": [
+"img/05B26J.png"
+]
+},
+{
+"id": "06B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 39,
+"q": "Care din simbolurile din figură reprezintă un tranzistor MOSFET cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/06B26J.png"
+]
+},
+{
+"id": "07B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 40,
+"q": "Care din simbolurile din figură reprezintă un tranzistor MOSFET cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3,
+"img": [
+"img/07B26J.png"
+]
+},
+{
+"id": "08B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 40,
+"q": "Care din simbolurile din figură reprezintă un tranzistor unijoncţiune (TUJ)cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/08B26J.png"
+]
+},
+{
+"id": "09B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 40,
+"q": "Care din simbolurile din figură reprezintă un tranzistor MOSFET cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/09B26J.png"
+]
+},
+{
+"id": "10B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 40,
+"q": "Care din simbolurile din figură reprezintă un tranzistor MOSFET cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2,
+"img": [
+"img/10B26J.png"
+]
+},
+{
+"id": "11B26J",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 40,
+"q": "Care din simbolurile din figură reprezintă un tranzistor unijoncţiune (TUJ)cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3,
+"img": [
+"img/11B26J.png"
+]
+},
+{
+"id": "12A26K",
+"diff": "A",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 41,
+"q": "Care din simbolurile din figură reprezintă un tranzistor bipolar PNP?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/12A26K.png"
+]
+},
+{
+"id": "15A26K",
+"diff": "A",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 41,
+"q": "Care din simbolurile din figură reprezintă un tranzistor bipolar NPN?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3,
+"img": [
+"img/15A26K.png"
+]
+},
+{
+"id": "17B26L",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 42,
+"q": "Care din simbolurile din figură reprezintă un tranzistor MOSFET cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/17B26L.png"
+]
+},
+{
+"id": "18B26L",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 42,
+"q": "Care din simbolurile din figură reprezintă reprezintă un tranzistor MOSFET cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2,
+"img": [
+"img/18B26L.png"
+]
+},
+{
+"id": "20B26M",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 42,
+"q": "Care din simbolurile din figură reprezintă un tranzistor JFET cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/20B26M.png"
+]
+},
+{
+"id": "21B26M",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 43,
+"q": "Care din simbolurile din figură reprezintă un tranzistor unijoncţiune (TUJ)cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/21B26M.png"
+]
+},
+{
+"id": "22B26M",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 43,
+"q": "Care din simbolurile din figură reprezintă un tranzistor unijoncţiune (TUJ)cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2,
+"img": [
+"img/22B26M.png"
+]
+},
+{
+"id": "23B26M",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 43,
+"q": "Care din simbolurile din figură reprezintă un tranzistor JFET cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3,
+"img": [
+"img/23B26M.png"
+]
+},
+{
+"id": "24A26N",
+"diff": "A",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 43,
+"q": "Care din simbolurile din figură reprezintă un tranzistor bipolar PNP?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/24A26N.png"
+]
+},
+{
+"id": "25B26N",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 43,
+"q": "Care din simbolurile din figură reprezintă un tranzistor JFET cu canal P?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/25B26N.png"
+]
+},
+{
+"id": "26B26N",
+"diff": "B",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 44,
+"q": "Care din simbolurile din figură reprezintă un tranzistor JFET cu canal N?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2,
+"img": [
+"img/26B26N.png"
+]
+},
+{
+"id": "27A26N",
+"diff": "A",
+"ch": 2,
+"sub": 6,
+"chapter": "COMPONENTE",
+"section": "TRANZISTORUL",
+"page": 44,
+"q": "Care din simbolurile din figură reprezintă un tranzistor bipolar NPN?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3,
+"img": [
+"img/27A26N.png"
+]
+},
+{
+"id": "01B27",
+"diff": "B",
+"ch": 2,
+"sub": 7,
+"chapter": "COMPONENTE",
+"section": "DISIPAŢIA CĂLDURII",
+"page": 44,
+"q": "De ce de regulă radiatoarele din aluminiu sunt eloxate în negru?",
+"opts": [
+"Din cauza formei complicate, este mai ieftină eloxarea decât vopsirea.",
+"Pentru protecţie la oxidare, iar eloxarea în negru este mai ieftină decât în alte culori.",
+"Din cauza formei complicate,căci eloxarea în negru pătrunde mai uşor în toate colţurile.",
+"Pentru a îmbunătăţi transmisia căldurii."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "02B27",
+"diff": "B",
+"ch": 2,
+"sub": 7,
+"chapter": "COMPONENTE",
+"section": "DISIPAŢIA CĂLDURII",
+"page": 44,
+"q": "Dacă aveţi de montat pe panoul din spate al unui aparat un radiator din aluminiu cu aripioare paralele, cum se recomandă să fie orientate acestea?",
+"opts": [
+"Indiferent dacă sunt verticale sau orizontale, dar totdeauna aripioarele să fie paralele cu latura cea mai mică a panoului.",
+"Indiferent dacă sunt verticale sau orizontale, dar totdeauna aripioarele să fie paralele cu latura cea mai mare a panoului.",
+"Totdeauna orizontale pentru un transfer mai bun de căldură.",
+"Totdeauna verticale pentru un transfer mai bun de căldură."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "03B27",
+"diff": "B",
+"ch": 2,
+"sub": 7,
+"chapter": "COMPONENTE",
+"section": "DISIPAŢIA CĂLDURII",
+"page": 44,
+"q": "Se ştie că la montarea tranzistoarelor de putere pe radiatoare se foloseşte o pastă specială compusă din ulei siliconic şi praf fin de alumină. Care este avantajul principal al acestei proceduri?",
+"opts": [
+"Se îmbunătăţeşte transmisia termică.",
+"Se protejază suprafaţa radiatorului contra corodării electrochimice.",
+"Se protejază suprafaţa radiatorului contra pătrunderii umezelii.",
+"Se îmbunătăţeşte izolaţia faţă de radiator."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "01B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 45,
+"q": "Care din simbolurile din figură reprezintă un amplificator operaţional în general?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/01B28J.png"
+]
+},
+{
+"id": "04B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 46,
+"q": "Care din simbolurile din figură reprezintă un amplificator în general?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3,
+"img": [
+"img/04B28J.png"
+]
+},
+{
+"id": "05B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 46,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"Şi\" (AND)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/05B28J.png"
+]
+},
+{
+"id": "06B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 46,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"SEPARATOR\" (BUFFER)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/06B28J.png"
+]
+},
+{
+"id": "11B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 47,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"Şi\" (and)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/11B28J.png"
+]
+},
+{
+"id": "12B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 48,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"INVERTOR\" (NOT)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/12B28J.png"
+]
+},
+{
+"id": "13B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 48,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"SEPARATOR\" (BUFFER)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2,
+"img": [
+"img/13B28J.png"
+]
+},
+{
+"id": "15B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 48,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"ŞI-NU\" (NAND)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/15B28J.png"
+]
+},
+{
+"id": "16B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 48,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"SAU\" (OR)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1,
+"img": [
+"img/16B28J.png"
+]
+},
+{
+"id": "17B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 49,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"SAU-NU\" (NOR)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3,
+"img": [
+"img/17B28J.png"
+]
+},
+{
+"id": "18B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 49,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"INVERTOR\" (NOT)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0,
+"img": [
+"img/18B28J.png"
+]
+},
+{
+"id": "19B28J",
+"diff": "B",
+"ch": 2,
+"sub": 8,
+"chapter": "COMPONENTE",
+"section": "DIVERSE",
+"page": 49,
+"q": "Care din simbolurile din figură reprezintă un circuit logic de tip \"ŞI\" (AND)?",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2,
+"img": [
+"img/19B28J.png"
+]
+},
+{
+"id": "01B31J",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 51,
+"q": "O sarcină artificială de 75 Ω este realizată prin conectarea în paralel a 8 rezistoare chimice neinductive şi absolut identice. Ce valoare are rezistenţa fiecăruia dintre ele?",
+"opts": [
+"300 Ω",
+"400 Ω",
+"450 Ω",
+"600 Ω"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "02B31J",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 51,
+"q": "O sarcină artificială de 50 Ω este realizată prin conectarea în paralel a 8 rezistoare chimice neinductive şi absolut identice. Ce valoare are rezistenţa fiecăruia dintre ele?",
+"opts": [
+"300Ω",
+"400Ω",
+"450Ω",
+"600Ω."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "03B31J",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 51,
+"q": "O sarcină artificială de 75 Ω este realizată prin conectarea în paralel a 6 rezistoare chimice neinductive şi absolut identice. Ce valoare are rezistenţa fiecăruia dintre ele?",
+"opts": [
+"300Ω",
+"400Ω",
+"450Ω",
+"600Ω."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "04B31J",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 51,
+"q": "O sarcină artificială de 50 Ω este realizată prin conectarea în paralel a 6 rezistoare chimice neinductive şi absolut identice. Ce valoare are rezistenţa fiecăruia dintre ele?",
+"opts": [
+"300Ω",
+"400Ω",
+"450Ω",
+"600Ω."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "09B31K",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 52,
+"q": "Se dă un circuit serie R,L,C alimentat în curent alternativ sinusoidal. Tensiunea la bornele inductanţei este Ul=300V, cea de la bornele condensatorului este Uc=300V, iar cea de la bornele rezistenţei este Ur=50V. Cât este tensiunea la bornele întregului circuit?",
+"opts": [
+"50V",
+"250V",
+"350V",
+"650V"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "22B31M",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 55,
+"q": "Divizorul rezistiv reglabil din figură este alimentat de la o sursă de tensiune constantă, iar regimul său este supravegheat cu instrumente de măsură ideale. |Cum se modifică indicaţiile acestora dacă rezistenţa potenţiometrului \"rp\" creşte?",
+"opts": [
+"A scade, V1 creşte, V2 scade.",
+"A scade, V1 scade, V2 creşte.",
+"A creşte, V1 creşte, V2 scade.",
+"A creşte, V1 scade, V2 creşte."
+],
+"ans": 0,
+"img": [
+"img/22B31M.png"
+]
+},
+{
+"id": "23B31M",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 55,
+"q": "Divizorul rezistiv reglabil din figură este alimentat de la o sursă de tensiune constantă, iar regimul său este supravegheat cu instrumente de măsură ideale. |Cum se modifică indicaţiile acestora dacă rezistenţa potenţiometrului \"rp\" scade?",
+"opts": [
+"A scade, V1 creşte, V2 scade.",
+"A scade, V1 scade, V2 creşte.",
+"A creşte, V1 creşte, V2 scade.",
+"A creşte, V1 scade, V2 creşte."
+],
+"ans": 3,
+"img": [
+"img/23B31M.png"
+]
+},
+{
+"id": "24B31M",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 56,
+"q": "Divizorul rezistiv reglabil din figură este alimentat de la o sursă de tensiune constantă, iar regimul său este supravegheat cu instrumente de măsură ideale. |Cum se modifică indicaţiile acestora dacă rezistenţa fixă \"r\" scade?",
+"opts": [
+"A scade, V1 creşte, V2 scade.",
+"A scade, V1 scade, V2 creşte.",
+"A creşte, V1 creşte, V2 scade.",
+"A creşte, V1 scade, V2 creşte."
+],
+"ans": 2,
+"img": [
+"img/24B31M.png"
+]
+},
+{
+"id": "25B31M",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 56,
+"q": "Divizorul rezistiv reglabil din figură este alimentat de la o sursă de tensiune constantă, iar regimul său este supravegheat cu instrumente de măsură ideale. Cum se modifică indicaţiile acestora dacă rezistenţa fixă \"r\" creşte?",
+"opts": [
+"A scade, V1 creşte, V2 scade.",
+"A scade, V1 scade, V2 creşte.",
+"A creşte, V1 creşte, V2 scade.",
+"A creşte, V1 scade, V2 creşte."
+],
+"ans": 1,
+"img": [
+"img/25B31M.png"
+]
+},
+{
+"id": "26B31",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 57,
+"q": "Cât este capacitatea echivalentă la bornele A, B ale circuitului din figură?",
+"opts": [
+"50pF",
+"100pF",
+"150pF",
+"200pF"
+],
+"ans": 0,
+"img": [
+"img/26B31.png"
+]
+},
+{
+"id": "27B31",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 57,
+"q": "Cât este capacitatea echivalentă la bornele A, B ale circuitului din figură?",
+"opts": [
+"5pF",
+"10pF",
+"25pF",
+"50pF"
+],
+"ans": 3,
+"img": [
+"img/27B31.png"
+]
+},
+{
+"id": "28B31",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 57,
+"q": "Cât este capacitatea echivalentă la bornele A, B ale circuitului din figură?",
+"opts": [
+"50pF",
+"100pF",
+"150pF",
+"200pF"
+],
+"ans": 0,
+"img": [
+"img/28B31.png"
+]
+},
+{
+"id": "29B31",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 57,
+"q": "Cât este capacitatea echivalentă la bornele A, B ale circuitului din figură?",
+"opts": [
+"50pF",
+"100pF",
+"150pF",
+"200pF"
+],
+"ans": 0,
+"img": [
+"img/29B31.png"
+]
+},
+{
+"id": "30B31",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 58,
+"q": "Cât este capacitatea echivalentă la bornele A, B ale circuitului din figură?",
+"opts": [
+"50pF",
+"100pF",
+"150pF",
+"200pF"
+],
+"ans": 1,
+"img": [
+"img/30B31.png"
+]
+},
+{
+"id": "31B31",
+"diff": "B",
+"ch": 3,
+"sub": 1,
+"chapter": "CIRCUITE",
+"section": "COMBINATII DE COMPONENTE",
+"page": 58,
+"q": "Cât este capacitatea echivalentă la bornele A, B ale circuitului din figură?",
+"opts": [
+"50pF",
+"100pF",
+"150pF",
+"200pF"
+],
+"ans": 1,
+"img": [
+"img/31B31.png"
+]
+},
+{
+"id": "01A32",
+"diff": "A",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 59,
+"q": "Analizând dispozitivul din figură se deduce că acesta este un filtru RC de tip:",
+"opts": [
+"Trece sus.",
+"Trece jos.",
+"Trece bandă.",
+"Trece tot."
+],
+"ans": 1,
+"img": [
+"img/01A32.png"
+]
+},
+{
+"id": "02A32J",
+"diff": "A",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 59,
+"q": "Care dintre tipurile de schemă din figură poate reprezenta un filtru trece bandă?",
+"opts": [
+"Tipul 1.",
+"Tipul 2.",
+"Tipul 3.",
+"Nici unul dintre tipuri."
+],
+"ans": 0,
+"img": [
+"img/02A32J.png"
+]
+},
+{
+"id": "03A32J",
+"diff": "A",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 59,
+"q": "Care dintre tipurile de schemă din figură poate reprezenta un filtru trece sus?",
+"opts": [
+"Tipul 1.",
+"Tipul 2.",
+"Tipul 3.",
+"Nici unul dintre tipuri."
+],
+"ans": 2,
+"img": [
+"img/03A32J.png"
+]
+},
+{
+"id": "04A32J",
+"diff": "A",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 60,
+"q": "Care dintre tipurile de schemă din figură poate reprezenta un filtru trece jos?",
+"opts": [
+"Tipul 1.",
+"Tipul 2.",
+"Tipul 3.",
+"Nici unul dintre tipuri."
+],
+"ans": 1,
+"img": [
+"img/04A32J.png"
+]
+},
+{
+"id": "05A32J",
+"diff": "A",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 60,
+"q": "Care dintre tipurile de schemă din figură poate reprezenta un filtru opreşte bandă?",
+"opts": [
+"Tipul 1.",
+"Tipul 2.",
+"Tipul 3.",
+"Nici unul dintre tipuri."
+],
+"ans": 3,
+"img": [
+"img/05A32J.png"
+]
+},
+{
+"id": "06B32",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 60,
+"q": "Caracteristica de frecvenţă (de transfer) din figură este specifică filtrului:",
+"opts": [
+"trece bandă.",
+"opreşte bandă.",
+"trece sus.",
+"trece jos"
+],
+"ans": 1,
+"img": [
+"img/06B32.png"
+]
+},
+{
+"id": "14B32M",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 61,
+"q": "Un circuit serie este compus dintr-un condensator C şi o inductanţă L, a căror reactanţe la 1000Hz sunt egale şi au valoarea Xc=Xl=250 Ω. Ce reactanţă va prezenta la borne acest circuit la frecvenţa de 2000Hz şi ce caracter va avea reactanţa?",
+"opts": [
+"375Ω - inductiv",
+"500Ω - inductiv",
+"375Ω - capacitiv",
+"500Ω - capacitiv"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "15B32M",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 61,
+"q": "Un circuit serie este compus dintr-un condensator C şi o inductanţă L, a căror reactanţe la 1000Hz sunt egale şi au valoarea Xc=Xl=250 Ω. Ce reactanţă va prezenta la borne acest circuit la frecvenţa de 500Hz şi ce caracter va avea reactanţa?",
+"opts": [
+"375Ω - inductiv",
+"500Ω - inductiv",
+"375Ω - capacitiv",
+"500Ω - capacitiv"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "16B32M",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 62,
+"q": "Un circuit serie este compus dintr-un condensator C şi o inductanţă L, a căror reactanţe la 1000Hz sunt egale şi au valoarea Xc=Xl=500 Ω. Ce reactanţă va prezenta la borne acest circuit la frecvenţa de 2000Hz şi ce caracter va avea reactanţa?",
+"opts": [
+"750Ω - inductiv",
+"250Ω - inductiv",
+"750Ω - capacitiv",
+"250Ω - capacitiv"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "17B32M",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 62,
+"q": "Un circuit serie este compus dintr-un condensator C şi o inductanţă L, a căror reactanţe la 1000Hz sunt egale şi au valoarea Xc=Xl=500 Ω. Ce reactanţă va prezenta la borne acest circuit la frecvenţa de 500Hz şi ce caracter va avea reactanţa?",
+"opts": [
+"750Ω - inductiv",
+"250Ω - inductiv",
+"750Ω - capacitiv",
+"250Ω - capacitiv"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "25B32N",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 63,
+"q": "Un ampilficator de RF cu un singur circuit acordat este reglat pentru frecvenţa centrală de 7000kHz şi prezintă o bandă de trecere (la atenuarea de -3dB) ΔF=280kHz. Cât este factorul de calitate în sarcină Qs al circuitului său acordat?",
+"opts": [
+"Qs=25",
+"Qs=50",
+"Qs=75",
+"Qs=100"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "26B32N",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 63,
+"q": "Un ampilficator de RF cu un singur circuit acordat este reglat pentru frecvenţa centrală de 7000kHz şi prezintă o bandă de trecere (la atenuarea de -3dB) ΔF=140kHz. Cât este factorul de calitate în sarcină Qs al circuitului său acordat?",
+"opts": [
+"Qs=25",
+"Qs=50",
+"Qs=75",
+"Qs=100"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "27B32N",
+"diff": "B",
+"ch": 3,
+"sub": 2,
+"chapter": "CIRCUITE",
+"section": "FILTRE",
+"page": 63,
+"q": "Un ampilficator de RF cu un singur circuit acordat este reglat pentru frecvenţa centrală de 7000kHz şi prezintă o bandă de trecere (la atenuarea de -3dB) ΔF=70kHz. Cât este factorul de calitate în sarcină Qs al circuitului său acordat?",
+"opts": [
+"Qs=25",
+"Qs=50",
+"Qs=75",
+"Qs=100"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01B33J",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 63,
+"q": "Circuitul din figură, considerând valorile marcate ale componentelor: (R=1kΩ/10 W, C1=30μF/350V, C2=30μF/350V), este folosit pentru netezirea pulsaţiilor unui redresor:",
+"opts": [
+"de tensiune mare şi curent mic.",
+"de tensiune mică şi curent mare.",
+"de tensiune şi curent mici.",
+"de tensiune şi curent mari."
+],
+"ans": 0,
+"img": [
+"img/01B33J.png"
+]
+},
+{
+"id": "02B33J",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 63,
+"q": "Circuitul din figură, considerând valorile marcate ale componentelor: (R=1kΩ/10 W, C1=3000μF/35V, C2=3000μF/35V), este folosit pentru netezirea pulsaţiilor unui redresor:",
+"opts": [
+"de tensiune mare şi curent mic.",
+"de tensiune mică şi curent mare.",
+"de tensiune şi curent mici.",
+"de tensiune şi curent mari."
+],
+"ans": 2,
+"img": [
+"img/02B33J.png"
+]
+},
+{
+"id": "03B33J",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 64,
+"q": "Circuitul din figură, considerând valorile marcate ale componentelor: (R=500Ω/30 W, C1=300μF/350V, C2=300μF/350V), este folosit pentru netezirea pulsaţiilor unui redresor:",
+"opts": [
+"de tensiune mare şi curent mic.",
+"de tensiune mică şi curent mare.",
+"de tensiune şi curent mici.",
+"de tensiune şi curent mari."
+],
+"ans": 3,
+"img": [
+"img/03B33J.png"
+]
+},
+{
+"id": "04B33J",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 64,
+"q": "Circuitul din figură, considerând valorile marcate ale componentelor: (R=300Ω/30 W, C1=3000μF/35V, C2=3000μF/35V), este folosit pentru netezirea pulsaţiilor unui redresor:",
+"opts": [
+"de tensiune mare şi curent mic.",
+"de tensiune mică şi curent mare.",
+"de tensiune şi curent mici.",
+"de tensiune şi curent mari."
+],
+"ans": 1,
+"img": [
+"img/04B33J.png"
+]
+},
+{
+"id": "06B33",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 65,
+"q": "Circuitul de mai jos reprezintă un:",
+"opts": [
+"Stabilizator.",
+"Invertor.",
+"oscilator de zgomot.",
+"Oscilator Gunn."
+],
+"ans": 0,
+"img": [
+"img/06B33.png"
+]
+},
+{
+"id": "07B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 65,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 1A tensiunea la borne scade la 12V. Cât este rezistenţa sa internă Ri?",
+"opts": [
+"Ri=2Ω",
+"Ri=4Ω",
+"Ri=8Ω",
+"Ri=16Ω"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "08B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 65,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 2A tensiunea la borne scade la 12V. Cât este rezistenţa sa internă Ri?",
+"opts": [
+"Ri=2Ω",
+"Ri=4Ω",
+"Ri=8Ω",
+"Ri=16Ω"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "09B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 65,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 0,5A tensiunea la borne scade la 12V. Cât este rezistenţa sa internă Ri?",
+"opts": [
+"Ri=2Ω",
+"Ri=4Ω",
+"Ri=8Ω",
+"Ri=16Ω"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "10B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 65,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 0,25A tensiunea la borne scade la 12V. Cât este rezistenţa sa internă Ri?",
+"opts": [
+"Ri=2Ω",
+"Ri=4Ω",
+"Ri=8Ω",
+"Ri=16Ω"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "11B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 65,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 1A tensiunea la borne scade la 12V. Cât este rezistenţa de sarcină Rs la care se obţine puterea maximă?",
+"opts": [
+"Rs=2Ω",
+"Rs=4Ω",
+"Rs=8Ω",
+"Rs=16Ω"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "12B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 65,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 2A tensiunea la borne scade la 12V. Cât este rezistenţa de sarcină Rs la care se obţine puterea maximă?",
+"opts": [
+"Rs=2Ω",
+"Rs=4Ω",
+"Rs=8Ω",
+"Rs=16Ω"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "13B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 66,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 0,5A tensiunea la borne scade la 12V. Cât este rezistenţa de sarcină Rs la care se obţine puterea maximă?",
+"opts": [
+"Rs=2Ω",
+"Rs=4Ω",
+"Rs=8Ω",
+"Rs=16Ω"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "14B33K",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 66,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 0,25A tensiunea la borne scade la 12V. Cât este rezistenţa de sarcină Rs la care se obţine puterea maximă?",
+"opts": [
+"Rs=2Ω",
+"Rs=4Ω",
+"Rs=8Ω",
+"Rs=16Ω"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "15B33L",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 66,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 1A tensiunea la borne scade la 12V. Cât este (teoretic) curentul de scurtcircuit Isc pe care-l poate debita sursa şi la care trebue asigurată protecţia?",
+"opts": [
+"Isc=1A",
+"Isc=2A",
+"Isc=4A",
+"Isc=8A"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "16B33L",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 66,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 2A tensiunea la borne scade la 12V. Cât este (teoretic) curentul de scurtcircuit Isc pe care-l poate debita sursa şi la care trebue asigurată protecţia?",
+"opts": [
+"Isc=1A",
+"Isc=2A",
+"Isc=4A",
+"Isc=8A"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "17B33L",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 66,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 0,5A tensiunea la borne scade la 12V. Cât este (teoretic) curentul de scurtcircuit Isc pe care-l poate debita sursa şi la care trebue asigurată protecţia?",
+"opts": [
+"Isc=1A",
+"Isc=2A",
+"Isc=4A",
+"Isc=8A"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "18B33L",
+"diff": "B",
+"ch": 3,
+"sub": 3,
+"chapter": "CIRCUITE",
+"section": "ALIMENTATOARE",
+"page": 66,
+"q": "Un alimentator de reţea are tensiunea de mers în gol 16V, dar dacă debitează un curent de 0,25A tensiunea la borne scade la 12V. Cât este (teoretic) curentul de scurtcircuit Isc pe care-l poate debita sursa şi la care trebue asigurată protecţia?",
+"opts": [
+"Isc=1A",
+"Isc=2A",
+"Isc=4A",
+"Isc=8A"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "04B34K",
+"diff": "B",
+"ch": 3,
+"sub": 4,
+"chapter": "CIRCUITE",
+"section": "AMPLIFICATOARE",
+"page": 69,
+"q": "Amplificatorul final de putere (PA) al unui emiţător funcţionează în clasă A. În acest caz în circuitul de ieşire al elementului amplificator circulă curent (anodic sau de colector):",
+"opts": [
+"Pe o durată mai mică decât jumătate din perioada semnalului de excitaţie.",
+"Pe o durată egală cu jumătate din perioada semnalului de excitaţie.",
+"Pe o durată mai micå decât perioada semnalului de excitaţie, dar mai mare decât jumătate din aceasta.",
+"Pe întreaga perioadă a semnalului de excitaţie."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "05B34K",
+"diff": "B",
+"ch": 3,
+"sub": 4,
+"chapter": "CIRCUITE",
+"section": "AMPLIFICATOARE",
+"page": 69,
+"q": "Amplificatorul final de putere (PA) al unui emiţător funcţionează în clasă AB. În acest caz în circuitul de ieşire al elementului amplificator circulă curent (anodic sau de colector):",
+"opts": [
+"Pe o durată mai mică decât jumătate din perioada semnalului de excitaţie.",
+"Pe o durată egală cu jumătate din perioada semnalului de excitaţie.",
+"Pe o durată mai micå decât perioada semnalului de excitaţie, dar mai mare decât jumătate din aceasta.",
+"Pe întreaga perioadă a semnalului de excitaţie."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "06B34K",
+"diff": "B",
+"ch": 3,
+"sub": 4,
+"chapter": "CIRCUITE",
+"section": "AMPLIFICATOARE",
+"page": 69,
+"q": "Amplificatorul final de putere (PA) al unui emiţător funcţionează în clasă B. În acest caz în circuitul de ieşire al elementului amplificator circulă curent (anodic sau de colector):",
+"opts": [
+"Pe o durată mai mică decât jumătate din perioada semnalului de excitaţie.",
+"Pe o durată egală cu jumătate din perioada semnalului de excitaţie.",
+"Pe o durată mai micå decât perioada semnalului de excitaţie, dar mai mare decât jumătate din aceasta.",
+"Pe întreaga perioadă a semnalului de excitaţie."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "07B34K",
+"diff": "B",
+"ch": 3,
+"sub": 4,
+"chapter": "CIRCUITE",
+"section": "AMPLIFICATOARE",
+"page": 69,
+"q": "Amplificatorul final de putere (PA) al unui emiţător funcţionează în clasă C. În acest caz în circuitul de ieşire al elementului amplificator circulă curent (anodic sau de colector):",
+"opts": [
+"Pe o durată mai mică decât jumătate din perioada semnalului de excitaţie.",
+"Pe o durată egală cu jumătate din perioada semnalului de excitaţie.",
+"Pe o durată mai micå decât perioada semnalului de excitaţie, dar mai mare decât jumătate din aceasta.",
+"Pe întreaga perioadă a semnalului de excitaţie."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "01B35",
+"diff": "B",
+"ch": 3,
+"sub": 5,
+"chapter": "CIRCUITE",
+"section": "DETECTOARE / DEMODULATOARE",
+"page": 71,
+"q": "Schema electrică din figura alăturată reprezintă:",
+"opts": [
+"un redresor.",
+"un detector MA.",
+"un stabilizator.",
+"un detector MP"
+],
+"ans": 1,
+"img": [
+"img/01B35.png"
+]
+},
+{
+"id": "02B36",
+"diff": "B",
+"ch": 3,
+"sub": 6,
+"chapter": "CIRCUITE",
+"section": "OSCILATOARE",
+"page": 72,
+"q": "Ce condiţii sunt necesare pentruca un oscilator LC cu reacţie să funcţioneze?",
+"opts": [
+"Montajul trebuie să aibă un câştig mai mic decât unitatea.",
+"Montajul trebuie să fie corect neutrodinat.",
+"Montajul trebuie să fie prevăzut cu o reacţie pozitivă suficient de profundă pentru a fi compensate pierderile proprii ale circuitului rezonant.",
+"Montajul trebuie să fie prevăzut cu o reacţie negativă suficient de profundă pentru a fi compensate pierderile proprii ale circuitului rezonant."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03A36J",
+"diff": "A",
+"ch": 3,
+"sub": 6,
+"chapter": "CIRCUITE",
+"section": "OSCILATOARE",
+"page": 73,
+"q": "Colpitts şi Clapp sunt tipuri de:",
+"opts": [
+"Alimentatoare în comutaţie.",
+"Stabilizatoare de tensiune.",
+"Oscilatoare.",
+"Modulatoare echilibrate."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "04A36J",
+"diff": "A",
+"ch": 3,
+"sub": 6,
+"chapter": "CIRCUITE",
+"section": "OSCILATOARE",
+"page": 73,
+"q": "Vackar şi Clapp sunt tipuri de:",
+"opts": [
+"Alimentatoare în comutaţie.",
+"Stabilizatoare de tensiune.",
+"Modulatoare echilibrate.",
+"Oscilatoare."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "05A36J",
+"diff": "A",
+"ch": 3,
+"sub": 6,
+"chapter": "CIRCUITE",
+"section": "OSCILATOARE",
+"page": 73,
+"q": "Hartley şi Clapp sunt tipuri de:",
+"opts": [
+"Alimentatoare în comutaţie.",
+"Oscilatoare.",
+"Stabilizatoare de tensiune.",
+"Modulatoare echilibrate."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06A36J",
+"diff": "A",
+"ch": 3,
+"sub": 6,
+"chapter": "CIRCUITE",
+"section": "OSCILATOARE",
+"page": 73,
+"q": "Colpitts şi Hartley sunt tipuri de:",
+"opts": [
+"Oscilatoare.",
+"Modulatoare echilibrate.",
+"Alimentatoare în comutaţie.",
+"Stabilizatoare de tensiune."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "04B37J",
+"diff": "B",
+"ch": 3,
+"sub": 7,
+"chapter": "CIRCUITE",
+"section": "BUCLA BLOCATA IN FAZA (PLL)",
+"page": 75,
+"q": "În figură este prezentată schema bloc funcţională a unui oscilator \"PLL\". Ce funcţie îndeplineşte modulul notat \"FTJ\"?",
+"opts": [
+"Filtru cu cuarţ de tip \"trece jos\" (în această schemă).",
+"Filtru de tip \"trece jos\"",
+"Formator de \"trenuri de impulsuri\" cu pas controlat.",
+"Formatorul \"tactului de juxtapunere'."
+],
+"ans": 1,
+"img": [
+"img/04B37J.png"
+]
+},
+{
+"id": "01A41",
+"diff": "A",
+"ch": 4,
+"sub": 1,
+"chapter": "RECEPTOARE",
+"section": "TIPURI",
+"page": 77,
+"q": "Analizaţi schema alăturată. Precizaţi ce fel de receptor reprezintă:",
+"opts": [
+"Sincrodină.",
+"Cu conversie directă.",
+"Superheterodină.",
+"Cu amplificare directă."
+],
+"ans": 2,
+"img": [
+"img/01A41.png"
+]
+},
+{
+"id": "02B41J",
+"diff": "B",
+"ch": 4,
+"sub": 1,
+"chapter": "RECEPTOARE",
+"section": "TIPURI",
+"page": 77,
+"q": "Un receptor pentru SSB conţine numai două oscilatoare. Ce tip de receptor este cel mai probabil să fie?",
+"opts": [
+"Receptor cu amplificare directă.",
+"Superheterodină cu simplă schimbare de frecvenţă.",
+"Superheterodină cu dublă schimbare de frecvenţă.",
+"Receptor cu conversie directă."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "03B41J",
+"diff": "B",
+"ch": 4,
+"sub": 1,
+"chapter": "RECEPTOARE",
+"section": "TIPURI",
+"page": 77,
+"q": "Un receptor pentru SSB conţine trei oscilatoare. Ce tip de receptor este cel mai probabil să fie?",
+"opts": [
+"Receptor cu amplificare directă.",
+"Superheterodină cu simplă schimbare de frecvenţă.",
+"Superheterodină cu dublă schimbare de frecvenţă.",
+"Receptor cu conversie directă."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "04A41K",
+"diff": "A",
+"ch": 4,
+"sub": 1,
+"chapter": "RECEPTOARE",
+"section": "TIPURI",
+"page": 77,
+"q": "Ce tip de receptor este posibil să nu conţină oscilatoare?",
+"opts": [
+"Receptorul cu amplificare directă.",
+"Receptor de tip \"diversity\".",
+"Această situaţie nu este posibilă.",
+"Receptorul cu conversie directă."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "05A41K",
+"diff": "A",
+"ch": 4,
+"sub": 1,
+"chapter": "RECEPTOARE",
+"section": "TIPURI",
+"page": 77,
+"q": "Care este numărul minim de oscilatoare pe care trebuie să-l conţină un receptor pentru semnale MA?",
+"opts": [
+"Trei.",
+"două.",
+"Unul.",
+"Niciunul."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "06A41K",
+"diff": "A",
+"ch": 4,
+"sub": 1,
+"chapter": "RECEPTOARE",
+"section": "TIPURI",
+"page": 77,
+"q": "Care este numărul minim de oscilatoare pe care trebuie să-l conţină un receptor pentru semnale telegrafice?",
+"opts": [
+"Trei.",
+"două.",
+"Unul.",
+"Niciunul."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "07A41K",
+"diff": "A",
+"ch": 4,
+"sub": 1,
+"chapter": "RECEPTOARE",
+"section": "TIPURI",
+"page": 77,
+"q": "Care este numărul minim de oscilatoare pe care trebuie să-l conţină un receptor pentru semnale SSB?",
+"opts": [
+"Trei.",
+"două.",
+"Unul.",
+"Niciunul."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "01B42",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 78,
+"q": "Receptorul a cărei schemă bloc este prezentată mai jos este destinat recepţiei semnalelor:",
+"opts": [
+"A3E, J3E, A1A.",
+"A3E, J3E, F3E.",
+"A3F, A3E, F3E.",
+"A3F, A1A, F3E."
+],
+"ans": 0,
+"img": [
+"img/01B42.png"
+]
+},
+{
+"id": "02A42J",
+"diff": "A",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 78,
+"q": "Ce fel de receptor reprezintă schema bloc din figură?",
+"opts": [
+"Un receptor superheterodină cu simplă schimbare de frecvenţă.",
+"Un receptor superheterodină cu dublă schimbare de frecvenţă.",
+"Un receptor cu amplificare directă.",
+"Un receptor cu conversie directă."
+],
+"ans": 0,
+"img": [
+"img/02A42J.png"
+]
+},
+{
+"id": "03B42J",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 78,
+"q": "Ce funcţie este posibil să îndeplinească blocul ne marcat din schema receptorului din figură?",
+"opts": [
+"Amplificator de joasă frecvenţă.",
+"Amplificator de frecvenţă intermediară.",
+"Amplificator de înaltă frecvenţă.",
+"Mixer."
+],
+"ans": 2,
+"img": [
+"img/03B42J.png"
+]
+},
+{
+"id": "04B42J",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 78,
+"q": "Ce funcţie este posibil să îndeplinească blocul ne marcat din schema receptorului din figură?",
+"opts": [
+"Amplificator de joasă frecvenţă.",
+"Amplificator de frecvenţă intermediară.",
+"Amplificator de înaltă frecvenţă.",
+"Mixer."
+],
+"ans": 3,
+"img": [
+"img/04B42J.png"
+]
+},
+{
+"id": "05B42J",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 79,
+"q": "Ce funcţie este posibil să îndeplinească blocul ne marcat din schema receptorului din figură?",
+"opts": [
+"Oscilator cu frcvenţă variabilă.",
+"Detector de produs.",
+"Oscilator de bătăi.",
+"Modulator echilibrat."
+],
+"ans": 0,
+"img": [
+"img/05B42J.png"
+]
+},
+{
+"id": "06B42J",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 79,
+"q": "Ce funcţie este posibil să îndeplinească blocul ne marcat din schema receptorului din figură?",
+"opts": [
+"Detector de produs.",
+"Amplificator de frecvenţă intermediară.",
+"Amplificator de înaltă frecvenţă.",
+"Mixer."
+],
+"ans": 1,
+"img": [
+"img/06B42J.png"
+]
+},
+{
+"id": "07B42J",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 79,
+"q": "Ce funcţie este posibil să îndeplinească blocul ne marcat din schema receptorului din figură?",
+"opts": [
+"Detector de produs.",
+"Circuit de accentuare.",
+"Oscilator de bătăi (BFO).",
+"Modulator echilibrat."
+],
+"ans": 2,
+"img": [
+"img/07B42J.png"
+]
+},
+{
+"id": "08B42J",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 79,
+"q": "Ce funcţie este posibil să îndeplinească blocul ne marcat din schema receptorului din figură?",
+"opts": [
+"Amplificator de joasă frecvenţă.",
+"Amplificator de frecvenţă intermediară.",
+"Amplificator de înaltă frecvenţă.",
+"Mixer."
+],
+"ans": 0,
+"img": [
+"img/08B42J.png"
+]
+},
+{
+"id": "09B42J",
+"diff": "B",
+"ch": 4,
+"sub": 2,
+"chapter": "RECEPTOARE",
+"section": "SCHEME BLOC",
+"page": 80,
+"q": "Ce funcţie este posibil să îndeplinească blocul ne marcat din schema receptorului din figură?",
+"opts": [
+"Detector de raport.",
+"Detector de vârf.",
+"Detector de produs.",
+"Detector de fază."
+],
+"ans": 2,
+"img": [
+"img/09B42J.png"
+]
+},
+{
+"id": "02B44",
+"diff": "B",
+"ch": 4,
+"sub": 4,
+"chapter": "RECEPTOARE",
+"section": "CARACTERISTICILE RECEPTOARELOR",
+"page": 80,
+"q": "Largimea de banda este data de:",
+"opts": [
+"numarul de etaje de amplificare",
+"tipul de antenna conectata la intrare",
+"tipul de filtru in media frecventa",
+"viteza de scanare a frecventelor"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03B51J",
+"diff": "B",
+"ch": 5,
+"sub": 1,
+"chapter": "EMIŢĂTOARE",
+"section": "TIPURI",
+"page": 82,
+"q": "Care dintre afirmaţiile care urmează constituie unul dintre argumentele principale pentru adoptarea unei scheme de emiţător cu translare de frecvenţă?",
+"opts": [
+"Este doar o simplă modă, care face produsul mai vandabil.",
+"Facilitează realizarea în aceiaşi casetă a receptorului şi a emiţătorului (Transceiver).",
+"Permite o comutare emisie/recepţie mai simplă.",
+"Conţinutul de armonice la ieşire este mai redus."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01B52",
+"diff": "B",
+"ch": 5,
+"sub": 2,
+"chapter": "EMIŢĂTOARE",
+"section": "SCHEME BLOC",
+"page": 82,
+"q": "Ce reprezintă schema bloc din figura alăturată?",
+"opts": [
+"Un emiţător cu multiplicare de frecvenţă F3E.",
+"Un oscilator cu buclă PLL.",
+"Un emiţător cu translatarea frecvenţei.",
+"Un repetor."
+],
+"ans": 0,
+"img": [
+"img/01B52.png"
+]
+},
+{
+"id": "02B52",
+"diff": "B",
+"ch": 5,
+"sub": 2,
+"chapter": "EMIŢĂTOARE",
+"section": "SCHEME BLOC",
+"page": 83,
+"q": "Ce reprezintă schema bloc din figura alăturată?",
+"opts": [
+"Un emiţător cu multiplicare de frecvenţă.",
+"Un emiţător telegrafic.",
+"Un emiţător cu translatarea frecvenţei.",
+"Un emiţător SSB."
+],
+"ans": 1,
+"img": [
+"img/02B52.png"
+]
+},
+{
+"id": "02B53J",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 83,
+"q": "Ce se înţelege prin VXO în limbajul curent al radioamatorilor?",
+"opts": [
+"Un tip de excitator în care semnalul unui oscilator cu frecvenţă variabilă (LC) este mixat cu cel provenind de la un oscilator pe frecvenţă fixă stabilizat cu cuarţ.",
+"Un tip de excitator în care frecvenţa unui oscilator cu cuarţ este modificată între anumite limite.",
+"Un tip de excitator în care se foloseşte un rezonator cu cuarţ ce oscilează direct pe o armonica mecanică a sa.",
+"Un tip de excitator în care frecvenţa unui oscilator LC este controlată permanent (prin reglaj automat) în comparaţie cu frecvenţa unui oscilator stabilizat cu cuarţ."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "03B53J",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 83,
+"q": "Ce se înţelege prin VFX în limbajul curent al radioamatorilor?",
+"opts": [
+"Un tip de excitator în care semnalul unui oscilator cu frecvenţă variabilă (LC) este mixat cu cel provenind de la un oscilator pe frecvenţă fixă stabilizat cu cuarţ.",
+"Un tip de excitator în care frecvenţa unui oscilator cu cuarţ este modificată între anumite limite.",
+"Un tip de excitator în care se foloseşte un rezonator cu cuarţ ce oscilează direct pe o armonica mecanică a sa.",
+"Un tip de excitator în care frecvenţa unui oscilator LC este controlată permanent (prin reglaj automat) în comparaţie cu frecvenţa unui oscilator stabilizat cu cuarţ."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "04B53J",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 84,
+"q": "Ce se înţelege prin XO în limbajul curent al radioamatorilor?",
+"opts": [
+"Un tip de excitator în care semnalul unui oscilator cu frecvenţă variabilă (LC) este mixat cu cel provenind de la un oscilator pe frecvenţă fixă stabilizat cu cuarţ.",
+"Un tip de excitator în care frecvenţa unui oscilator cu cuarţ este modificată între anumite limite.",
+"Un tip de excitator în care frecvenţa unui oscilator LC este controlată permanent (prin reglaj automat) în comparaţie cu frecvenţa unui oscilator stabilizat cu cuarţ.",
+"Un tip de excitator pe frecvenţă fixă pilotat cu cuarţ."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "05B53J",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 84,
+"q": "Ce se înţelege prin VFO în limbajul curent al radioamatorilor?",
+"opts": [
+"Un tip de excitator în care semnalul unui oscilator cu frecvenţă variabilă (LC) este mixat cu cel provenind de la un oscilator pe frecvenţă fixă stabilizat cu cuarţ.",
+"Un tip de excitator în care frecvenţa unui oscilator cu cuarţ este modificată între anumite limite.",
+"Un tip de excitator în care se foloseşte un rezonator cu cuarţ ce oscilează direct pe o armonica mecanică a sa.",
+"Un tip de excitator în care se foloseşte un oscilator LC cu frecvenţă variabilă."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "06B53L",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 84,
+"q": "Ce tip de emisiune produce un emiţător de telefonie dacă pentru formarea semnalului foloseşte un modulator echilibrat urmat de un filtru cu banda de 2,5kHz?",
+"opts": [
+"Emisiuni MF cu bandă îngustă.",
+"Emisiuni cu modulaţie de fază.",
+"Emisiuni cu bandă laterală dublă.",
+"Emisiuni cu bandă laterală unică."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "07B53K",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 84,
+"q": "Care din procedurile ce urmează poate fi folosită pentru obţinerea modulaţiei de frecvenţă?",
+"opts": [
+"Folosind un modulator echilibrat şi a unui amplificator audio.",
+"Folosind un modulator echilibrat cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu etajul final."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "08B53K",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 84,
+"q": "Care din procedurile ce urmează poate fi folosită pentru obţinerea modulaţiei de fază?",
+"opts": [
+"Folosind un modulator cu reactanţă controlată, cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu etajul final.",
+"Folosind un modulator echilibrat cuplat cu un oscilator.",
+"Folosind un modulator echilibrat şi a unui amplificator audio."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "09B53K",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 84,
+"q": "Care din procedurile ce urmează poate fi folosită pentru obţinerea modulaţiei unghiulare?",
+"opts": [
+"Folosind un modulator echilibrat şi a unui amplificator audio.",
+"Folosind un modulator echilibrat cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu etajul final."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "10B53L",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 84,
+"q": "Care din procedurile ce urmează poate fi folosită pentru obţinerea modulaţiei cu dublă bandă laterală?",
+"opts": [
+"Folosind un modulator cu reactanţă controlată, cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu. un filtru cu bandă îngustă.",
+"Folosind un oscilator \"de purtătoare\" şi a unui amplificator audio.",
+"Folosind un modulator echilibrat cuplat cu un oscilator \"de purtătoare\"."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "11B53L",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 85,
+"q": "Care din procedurile ce urmează poate fi folosită pentru obţinerea modulaţiei cu bandă laterală unică?",
+"opts": [
+"Folosind un modulator echilibrat şi a unui amplificator audio.",
+"Folosind un modulator echilibrat, urmat de un filtru cu bandă îngustă.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată,cuplat cu. un filtru cu bandă îngustă."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "12B53L",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 85,
+"q": "Care din procedurile ce urmează poate fi folosită pentru obţinerea modulaţiei cu bandă laterală unică?",
+"opts": [
+"Folosind un modulator echilibrat, urmat de un filtru cu bandă îngustă.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu. un filtru cu bandă îngustă.",
+"Folosind un modulator echilibrat atacat de un semnal DSB.",
+"Folosind un modulator cu reactanţă controlată, urmat de un mixer echilibrat."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "13B53L",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 85,
+"q": "Care din procedurile ce urmează poate fi folosită pentru obţinerea modulaţiei cu dublă bandă laterală?",
+"opts": [
+"Folosind un modulator de tip \"Husky\" şi a unui defazor de 90 grade (metoda defazajului).",
+"Folosind un modulator echilibrat şi a unui oscilator \"de purtătoare\".",
+"Folosind un modulator cu reactanţă controlată, cuplat cu un oscilator.",
+"Folosind un modulator cu reactanţă controlată, cuplat cu. un filtru cu bandă îngustă."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "14B53",
+"diff": "B",
+"ch": 5,
+"sub": 3,
+"chapter": "EMIŢĂTOARE",
+"section": "FUNCŢIONARE ETAJELOR EMITATOARELOR",
+"page": 85,
+"q": "Ce este un modulator echilibrat?",
+"opts": [
+"Un modulator care produce semnal MF cu deviaţia echilibrată.",
+"Un modulator care produce semnal SSB cu purtătoarea suprimată.",
+"Un modulator care produce semnal DSB cu purtătoarea suprimată.",
+"Un modulator care produce semnal MF cu purtătoarea suprimată."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "01B54J",
+"diff": "B",
+"ch": 5,
+"sub": 4,
+"chapter": "EMIŢĂTOARE",
+"section": "CARACTERISTICILE EMITATOARELOR",
+"page": 85,
+"q": "Un emiţător asigură o tensiune de 20 Volţi eficace la bornele unei rezistenţe de sarcină de 50Ω. Ce putere utilă corespunde acestui regim?",
+"opts": [
+"4W",
+"6W",
+"8W",
+"10W"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "02B54J",
+"diff": "B",
+"ch": 5,
+"sub": 4,
+"chapter": "EMIŢĂTOARE",
+"section": "CARACTERISTICILE EMITATOARELOR",
+"page": 85,
+"q": "Un emiţător asigură o tensiune de 30 Volţi eficace la bornele unei rezistenţe de sarcină de 50Ω. Ce putere utilă corespunde acestui regim?",
+"opts": [
+"14W",
+"16W",
+"18W",
+"20W"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03B54J",
+"diff": "B",
+"ch": 5,
+"sub": 4,
+"chapter": "EMIŢĂTOARE",
+"section": "CARACTERISTICILE EMITATOARELOR",
+"page": 85,
+"q": "Un emiţător asigură o tensiune de 30 Volţi eficace la bornele unei rezistenţe de sarcină de 75Ω. Ce putere utilă corespunde acestui regim?",
+"opts": [
+"6W",
+"9W",
+"10W",
+"12W"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "04B54J",
+"diff": "B",
+"ch": 5,
+"sub": 4,
+"chapter": "EMIŢĂTOARE",
+"section": "CARACTERISTICILE EMITATOARELOR",
+"page": 86,
+"q": "Un emiţător asigură o tensiune de 50 Volţi eficace la bornele unei rezistenţe de sarcină de 50Ω. Ce putere utilă corespunde acestui regim?",
+"opts": [
+"25W",
+"50W",
+"100W",
+"250W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "05B54J",
+"diff": "B",
+"ch": 5,
+"sub": 4,
+"chapter": "EMIŢĂTOARE",
+"section": "CARACTERISTICILE EMITATOARELOR",
+"page": 86,
+"q": "Un emiţător asigură o tensiune de 150 Volţi eficace la bornele unei rezistenţe de sarcină de 75Ω. Ce putere utilă corespunde acestui regim?",
+"opts": [
+"100W",
+"200W",
+"300W",
+"400W"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "06B54J",
+"diff": "B",
+"ch": 5,
+"sub": 4,
+"chapter": "EMIŢĂTOARE",
+"section": "CARACTERISTICILE EMITATOARELOR",
+"page": 86,
+"q": "Un emiţător asigură o tensiune de 10 Volţi eficace la bornele unei rezistenţe de sarcină de 50Ω. Ce putere utilă corespunde acestui regim?",
+"opts": [
+"2W",
+"5W",
+"10W",
+"25W"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "01B61",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 88,
+"q": "Una din figurile de mai jos reprezintă antena dipol îndoit. Precizaţi care:",
+"opts": [
+"Figura 1.",
+"Figura 2.",
+"Figura 3.",
+"Figurile 1 şi 3."
+],
+"ans": 1,
+"img": [
+"img/01B61.png"
+]
+},
+{
+"id": "02B61",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 88,
+"q": "Precizaţi care din figurile de mai jos poate reprezenta antena verticală în sfert de undă (Ground Plane).",
+"opts": [
+"Figura 1.",
+"Figura 2.",
+"Figura 3.",
+"Figurile 2şi 3."
+],
+"ans": 0,
+"img": [
+"img/02B61.png"
+]
+},
+{
+"id": "03B61",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 88,
+"q": "Se consideră un dipol în semiundă alimentat la frecvenţa de rezonanţă. Care dintre cele trei figuri alăturate reprezintă distribuţiile de curent şi tensiune în această antenă?",
+"opts": [
+"Fig.1.",
+"Fig.2.",
+"Fig.3.",
+"Nici una."
+],
+"ans": 1,
+"img": [
+"img/03B61.png"
+]
+},
+{
+"id": "04B61",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 88,
+"q": "Câte elemente active conţine o antenă Yagi cu 5 elemente?",
+"opts": [
+"1 element.",
+"2 elemente.",
+"3 elemente.",
+"4 elemente."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "05B61J",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 89,
+"q": "Cum se modifică impedanţa de intrare la rezonanţă Zin a unei antene \"Ground plane\" (în λ/4), dacă radialele vor fi înclinate în jos?",
+"opts": [
+"Zin scade.",
+"Zin creşte.",
+"Zin este constantă.",
+"Zin devine capacitivă"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06B61J",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 89,
+"q": "Cât este valoarea aproximativă a impedanţei de intrare la rezonanţă Zin a unei antene \"Ground plane\" (în λ/4), dacă radialele sunt înclinate în jos la 45 de grade?",
+"opts": [
+"Zin=18Ω",
+"Zin=36Ω",
+"Zin=52Ω",
+"Zin=72Ω"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "11B61J",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 89,
+"q": "Cât este valoarea aproximativă a impedanţei de intrare la rezonanţă Zin a unei antene \"Ground plane\" (în λ/4), dacă radialele sunt într-un plan perpendicular pe radiator?",
+"opts": [
+"Zin=18Ω",
+"Zin=36Ω",
+"Zin=52Ω",
+"Zin=72Ω"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "12B61J",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 89,
+"q": "Care este motivul principal pentru care antena \"Ground plane\" (în λ/4) se realizează cu radialele înclinate în jos?",
+"opts": [
+"Astfel creşte unghiul fată de orizont al lobului principal.",
+"Este mai uşor de construit în această formă, deoarece radialele sunt în prelungirea ancorelor.",
+"În această formă pe radiale se depozitează mai puţină apă (şi deci şi gheaţă)",
+"Prin înclinarea radialelor cu un anumit unghi faţă de orizontală, impedanţa de intrare la rezonanţă Zin poate fi adusă la aproximativ 52Ω."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "13B61J",
+"diff": "B",
+"ch": 6,
+"sub": 1,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "TIPURI DE ANTENE",
+"page": 90,
+"q": "Cât este valoarea aproximativă a impedanţei de intrare la rezonanţă Zin, a unei antene dipol orizontal în λ/2 instalat la o înălţime faţă de sol mai mare de λ/2?",
+"opts": [
+"Zin=18Ω",
+"Zin=36Ω",
+"Zin=52Ω",
+"Zin=72Ω"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01A62J",
+"diff": "A",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 90,
+"q": "Una din diagramele prezentate mai jos este diagrama de radiaţie tipică antenei \"Long Yagi\". Precizaţi care:",
+"opts": [
+"Diagrama 1.",
+"Diagrama 2.",
+"Diagrama 3.",
+"Diagramele 2 şi 3."
+],
+"ans": 0,
+"img": [
+"img/01A62J.png"
+]
+},
+{
+"id": "02A62J",
+"diff": "A",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 90,
+"q": "Una din diagramele prezentate mai jos este diagrama de radiaţie tipică antenei \" Dipol simplu în λ/2\". Precizaţi care:",
+"opts": [
+"Diagrama 1.",
+"Diagrama 2.",
+"Diagrama 3.",
+"Diagramele 1 şi 3."
+],
+"ans": 1,
+"img": [
+"img/02A62J.png"
+]
+},
+{
+"id": "03A62J",
+"diff": "A",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 91,
+"q": "Una din diagramele prezentate mai jos este diagrama de radiaţie tipică antenei denumită în mod obişnuit \"Beam\". Precizaţi care:",
+"opts": [
+"Diagrama 1.",
+"Diagrama 2.",
+"Diagrama 3.",
+"Diagramele 2 şi 3."
+],
+"ans": 0,
+"img": [
+"img/03A62J.png"
+]
+},
+{
+"id": "04B62K",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 91,
+"q": "Care dintre figurile de mai jos ar putea fi cel mai probabil diagrama de radiaţie a antenei fir lung (Long Wire)?",
+"opts": [
+"Diagrama 1.",
+"Diagrama 2.",
+"Diagrama 3.",
+"Diagramele 2 şi 3."
+],
+"ans": 0,
+"img": [
+"img/04B62K.png"
+]
+},
+{
+"id": "05B62K",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 91,
+"q": "Care dintre figurile de mai jos este diagrama de radiaţie în plan orizontal a antenei verticale în λ/4?",
+"opts": [
+"Diagrama 1.",
+"Diagrama 2.",
+"Diagrama 3.",
+"Diagramele 1 sau 2."
+],
+"ans": 2,
+"img": [
+"img/05B62K.png"
+]
+},
+{
+"id": "06B62K",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 91,
+"q": "Care dintre figurile de mai jos este diagrama de radiaţie a antenei denumită în mod obişnuit \"Beam\"?",
+"opts": [
+"Diagrama 1.",
+"Diagrama 2.",
+"Diagrama 3.",
+"Diagramele 1şi 3."
+],
+"ans": 1,
+"img": [
+"img/06B62K.png"
+]
+},
+{
+"id": "09B62L",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 92,
+"q": "Care dintre cele trei figuri reprezintă diagrama de radiaţie în plan orizontal a unui dipol montat orizontal?",
+"opts": [
+"Diagrama 1.",
+"Diagrama 2.",
+"Diagrama 3.",
+"Diagramele 2 şi 3."
+],
+"ans": 0,
+"img": [
+"img/09B62L.png"
+]
+},
+{
+"id": "11B62",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 92,
+"q": "Comparată cu un dipol λ/2, o antenă directivă aduce un spor de semnal de două puncte pe scara Smetrului. Cât este câştigul său raportat la dipolul λ/2?",
+"opts": [
+"2 dBd",
+"6 dBd",
+"9 dBd",
+"12 dBd"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "12B62M",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 93,
+"q": "Un emiţător cu puterea la ieşire de 50W foloseşte o antenă cu câştigul G= 6dBd. Cât de mare trebuie să fie puterea emiţătorului pentru ca folosind o antenă cu un câştig de numai 3dBd să se asigure acelaşi câmp radioelectric la recepţie?",
+"opts": [
+"75W",
+"100W",
+"150W",
+"300W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "13B62M",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 93,
+"q": "Un emiţător cu puterea la ieşire de 50 W foloseşte o antenă cu câştigul G=13 dBi. Cât de mare trebuie să fie puterea emiţătorului cu care folosind o antenă cu un câştig de 3dBi, să se asigure acelaşi câmp radioelectric la recepţie?",
+"opts": [
+"100W",
+"200W",
+"250W",
+"500W"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "14B62M",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 93,
+"q": "Un emiţător cu puterea la ieşire de 50 W foloseşte o antenă cu câştigul G=10dBd. Cât de mare trebuie să fie puterea emiţătorului pentru ca folosind o antenă cu un câştig de 4dBd să se asigure acelaşi câmp radioelectric la recepţie?",
+"opts": [
+"100W",
+"200W",
+"250W",
+"500W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "15B62M",
+"diff": "B",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 93,
+"q": "Un emiţător cu putere la ieşire de 50W foloseşte o antenă cu câştigul G=9dB. Cât de mare trebuie să fie puterea emiţătorului pentru ca folosind o antenă cu un câştig de 3dB să se asigure acelaş câmp radioelectric la recepţie?",
+"opts": [
+"100W",
+"200W",
+"250W",
+"500W"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "17A62",
+"diff": "A",
+"ch": 6,
+"sub": 2,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "CARACTERISTICILE ANTENEI",
+"page": 93,
+"q": "Printre caracteristicile unor antene este şi \"raportul faţă/spate\". Cum se defineşte acesta?",
+"opts": [
+"Este numărul de directori împărţit la numărul de reflectori.",
+"Este raportul între distanţele: director-element activ şi respectiv reflector-element activ.",
+"Este raportul între puterea aparent radiată pe direcţia maximului lobului principal şi puterea aparent radiată în direcţia exact opusă.",
+"Este raportul între media puterii radiată în lobul principal şi media puterii radiată în lobii secundari."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "01B63",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 93,
+"q": "Dacă ΔL şi ΔC sunt elemente \"distribuite\", ce reprezintă circuitul din figură?",
+"opts": [
+"Schema echivalentă a unui cablu coaxial.",
+"Schema echivalentă a unei linii bifilare.",
+"Schema echivalentă a unui filtru de armonice.",
+"Schema echivalentă a unui filtru de reţea."
+],
+"ans": 1,
+"img": [
+"img/01B63.png"
+]
+},
+{
+"id": "04B63J",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 94,
+"q": "O antenă la rezonanţă şi cu impedanţa la borne de 300Ω, este cuplată direct cu un fider fără pierderi, a cărui impedanţă caracteristică este de 75Ω. Ce raport de undă staţionară se obţine pe fider?",
+"opts": [
+"SWR=2",
+"SWR=3",
+"SWR=4",
+"SWR=5"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05B63J",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 94,
+"q": "La un fider cu impedanţa caracteristică de 75Ω este conectată o sarcină artificială de 50Ω. Cât este raportul de undă staţionară pe fider?",
+"opts": [
+"SWR=1,0",
+"SWR=1,5",
+"SWR=2,0",
+"SWR=2,5"
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "10B63",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 95,
+"q": "Pe toată lungimea unui fider fără pierderi şi fără neregularităţi:",
+"opts": [
+"SWReste totdeauna constant.",
+"SWR creşte totdeauna pe măsură ce ne deplasăm în sensul de la sarcină spre emiţător.",
+"SWR scade totdeauna pe măsură ce ne deplasăm, în sensul de la sarcină spre emiţător.",
+"Afirmaţia de la punctul 1 este valabilă numai în cazul adaptării perfecte (SWR=1), în toate celelalte cazuri sunt valabile afirmaţiile de la punctele 2 sau 3, după cum impedanţa de sarcină este mai mare. respectiv mai mică decât cea a fiderului."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "11B63",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 95,
+"q": "Două reflectometre absolut identice sunt montate unul la capătul dinspre antenă, celălalt la capătul dinspre emiţător al unui fider coaxial care nu are neomogenităţi, dar are pierderi care nu pot fi neglijate. Dacă reflectometrul din spre antenă arată SWR=2 ce valoare poate indica cel din spre emiţător?",
+"opts": [
+"Totdeauna mai mic sau cel mult egal cu cel din spre antenă.",
+"Totdeauna mai mare sau cel mult egal cu cel din spre antenă.",
+"Valabil răspunsul de la pct.1 dacă modulul impedanţei antenei este mai mic decât impedanţa caracteristică a fiderului, sau cel de la pct.2 în cazul contrar.",
+"Valabil răspunsul de la pct.1 dacă impedanţa antenei are caracter inductiv, sau cel de la pct.2 dacă are caracter capacitiv."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "12B63",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 95,
+"q": "Impedanţa caracteristică a unei linii de transmisiune (a unui fider) pentru o frecvenţă dată este:",
+"opts": [
+"Impedanţa unităţii de lungime de linie (Ohmi/metru).",
+"Impedanţa care conectată ca sarcină nu reflectă energie.",
+"Impedanţa de intrare când linia lucrează în scurtcircuit.",
+"Impedanţa de intrare când linia lucrează în gol."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "13B63",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 95,
+"q": "La bornele fiderului unei antene s-a măsurat un raport de unde staţionare SWR=2.Este posibil să se îmbunătăţească raportul de unde staţionare pe acest fider dacă între el şi emiţător se intercalează un circuit suplimentar de adaptare (TRANSMATCH)?",
+"opts": [
+"Da, dar numai dacă atenuarea proprie a fiderului nu este prea mare.",
+"Nu. SWR pe fider va rămâne acelaşi în această situaţie.",
+"Da, totdeauna se îmbunătăţeşte SWR pe fider dacă între el şi Tx se intercalează un Transmatch.",
+"În funcţie de structura schemei Transmatch-ului, SWR pe fider poate să crească sau să scadă."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "14B63L",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 96,
+"q": "Un reflectometru de bună calitate montat la ieşirea unui emiţător, indică în funcţionare o putere în undă directă de 150 W şi o putere în undă reflectată de 25 W. Care este puterea utilă care se debitează la intrarea în fider?",
+"opts": [
+"125W",
+"150W",
+"175W",
+"radical(150x150-25x25)=122,5 W"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "18B63J",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 96,
+"q": "Un cablu coaxial cu atenuare neglijabilă şi cu impedanţă caracteristică Zo=50Ω este terminat pe o sarcină rezistivă Zs=25Ω. Cât este raportul de unde staţionare pe cablu în condiţiile date?",
+"opts": [
+"SWR=3 căci 25/50=0,5 iar SWR=(1+0,5)/(1-0,5)=3.",
+"SWR=4 căci SWR=(50x50)/(25x25)=4.",
+"SWR=2 căci SWR=50/25=2.",
+"SWR=1,73 căci SWR=radical((50+25)/(50-25))=radical(3)."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "21B63",
+"diff": "B",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 97,
+"q": "Cu ajutorul unei sonde de tensiune, pe un fider s-au găsit: într-un punct de tensiune maximă Umax=100V, iar în punctul de tensiune minimă cel mai apropiat Umin=50V. Cât este raportul de unde staţionare (SWR) în zona controlată?",
+"opts": [
+"SWR=(100+50)/(100-50)=3",
+"SWR=radical((100+50)/(100-50))=radical(3)=1,73",
+"SWR=100/50 = 2",
+"SWR=radical(100/50)=radical(2)=1,41"
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "22A63M",
+"diff": "A",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 97,
+"q": "Dacă scade frecvenţa de lucru ce se întâmplă cu pierderile în dielectricul fiderului?",
+"opts": [
+"Scad totdeauna.",
+"Cresc totdeauna.",
+"Rămân constante.",
+"Depinde de tipul dielectricului."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "23A63M",
+"diff": "A",
+"ch": 6,
+"sub": 3,
+"chapter": "ANTENE ŞI LINII DE TRANSMISIUNE",
+"section": "LINII DE TRANSMISIUNE",
+"page": 97,
+"q": "Dacă se creste frecvenţa de lucru ce se întâmplă cu pierderile în dielectricul fiderului?",
+"opts": [
+"Scad totdeauna.",
+"Cresc totdeauna.",
+"Rămân constante.",
+"Depinde de tipul dielectricului."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "01B70J",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 98,
+"q": "Analizaţi figura de mai jos şi stabiliţi care este “zona de tăcere”.",
+"opts": [
+"Zona 1.",
+"Zona 2.",
+"Zona 3.",
+"Zonele 1+3."
+],
+"ans": 1,
+"img": [
+"img/01B70J.png"
+]
+},
+{
+"id": "02B70J",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 98,
+"q": "Analizaţi figura de mai jos şi stabiliţi care este “zona de undă directă”.",
+"opts": [
+"Zona 1.",
+"Zona 2.",
+"Zona 3.",
+"Zonele 2+3."
+],
+"ans": 0,
+"img": [
+"img/02B70J.png"
+]
+},
+{
+"id": "03B70J",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 98,
+"q": "Analizaţi figura de mai jos şi stabiliţi care este “zona de propagare prin salt",
+"opts": [
+"Zonele 1+2.",
+"Zona 2.",
+"Zona 3.",
+"Zona 1."
+],
+"ans": 2,
+"img": [
+"img/03B70J.png"
+]
+},
+{
+"id": "04B70J",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 98,
+"q": "Analizaţi figura de mai jos şi stabiliţi care este zona denumită în mod obişnuit “de noapte” pentru banda de 80m.",
+"opts": [
+"Zona 1.",
+"Zona 2.",
+"Zona 3.",
+"Zonele 1+2."
+],
+"ans": 2,
+"img": [
+"img/04B70J.png"
+]
+},
+{
+"id": "08B70K",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 99,
+"q": "În care dintre benzile de amator menţionate mai jos este probabilitatea mai mare de apariţie a propagării prin \"E sporadic\"?",
+"opts": [
+"În banda de 2m.",
+"În banda de 6m.",
+"În banda de 20m.",
+"În banda de 80m."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "13B70L",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 100,
+"q": "Ce tipuri de emisiuni sunt afectate cel mai mult de fadingul selectiv?",
+"opts": [
+"A1A şi J3E.",
+"F3E şi A3E.",
+"SSB şi AMTOR.",
+"SSTV şi CW."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "14B70L",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 100,
+"q": "În funcţie de lărgimea de bandă ocupată a semnalului transmis, în care caz efectul fadingului selectiv este mai pronunţat?",
+"opts": [
+"Totdeauna la semnalele de bandă largă.",
+"Totdeauna la semnalele de bandă îngustă.",
+"La semnalele de bandă îngustă numai în cazul propagării pe \"traseul lung\" (long path).",
+"La semnalele de bandă îngustă numai în cazul propagării pe \"traseul scurt\" (short path)."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "17B70M",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 100,
+"q": "Care este cauza cea mai probabilă a apariţiei aurorei Boreale?",
+"opts": [
+"Creşterea numărului de pete solare.",
+"Scăderea numărului de pete solare.",
+"Bombardamentul cu particule puternic ionizante emise de soare.",
+"Norul de micro meteoriţi concentrat de forţa centrifugă în zona polară."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "18B70M",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 100,
+"q": "În ce direcţie trebue îndreptată o antenă directivă situată în hemisfera nordică pentru a utiliza optim propagarea pe auroră?",
+"opts": [
+"Spre Sud.",
+"Spre Nord",
+"Spre Est.",
+"Spre West."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "19B70M",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 100,
+"q": "Unde anume în ionosferă este situată aurora Boreală?",
+"opts": [
+"La înălţimea stratului F1.",
+"La înălţimea stratului F2.",
+"La înălţimea stratului E.",
+"La înălţimea stratului D."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "20B70M",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 100,
+"q": "Care dintre modurile de lucru enumerate mai jos sunt cele mai potrivite în condiţiile propagării pe auroră?",
+"opts": [
+"CW.",
+"SSB şi FM.",
+"FM şi PM4)",
+"DSB şi RTTY."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "21B70N",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 100,
+"q": "Cum se explică faptul că \"orizontul radio\" depăşeşte orizontul geometric?",
+"opts": [
+"Prin propagarea pe stratul E.",
+"Prin propagarea pe stratul F.",
+"Prin propagarea pe straturile E şi F.",
+"Prin curbarea traseului undelor radio."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "22B70N",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 101,
+"q": "Aproximativ cu ce procent creşte orizontul radio faţă de orizontul geometric?",
+"opts": [
+"15%",
+"50%",
+"100%",
+"200%"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "23B70",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 101,
+"q": "Aproximativ la ce distanţă este limitată în mod obişnuit propagarea în VHF?",
+"opts": [
+"1000km",
+"2000km",
+"3000km",
+"4000km"
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "24B70",
+"diff": "B",
+"ch": 7,
+"sub": 0,
+"chapter": "PROPAGARE",
+"section": "PROPAGARE",
+"page": 101,
+"q": "Care dintre fenomenele de propagare este cauza cea mai probabilă, dacă un semnal VHF este recepţionat la o distanţă mai mare de 1000km?",
+"opts": [
+"Absorbţie în stratul D.",
+"Rotaţie Faraday.",
+"Ghid (\"ducting\") troposferic.",
+"Difracţie pe creastă."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "02B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 102,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 100MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 1ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±1Hz.",
+"±10Hz.",
+"±100Hz.",
+"±1000Hz."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "03B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 102,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 100MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 10ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±1Hz.",
+"±10Hz.",
+"±100Hz.",
+"±1000Hz."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "04B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 102,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 10MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 10ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±1Hz.",
+"±10Hz.",
+"±100Hz.",
+"±1000Hz."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 102,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 10MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 1ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±1Hz.",
+"±10Hz.",
+"±100Hz.",
+"±1000Hz."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "06B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 102,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 30MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 10ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±100Hz.",
+"±200Hz.",
+"±300Hz.",
+"±400Hz."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "07B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 102,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 20MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 10ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±100Hz.",
+"±200Hz.",
+"±300Hz.",
+"±400Hz."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "08B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 103,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 20MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 5ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±1Hz.",
+"±10Hz.",
+"±100Hz.",
+"±1000Hz."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "09B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 103,
+"q": "Care este eroarea absolută cu care se măsoară frecvenţa de 100MHz folosind un frecvenţmetru digital a cărui bază de timp internă este garantată la 5ppm (părţi per milion)? (se neglijază eroarea numărătorului şi a porţii).",
+"opts": [
+"±10Hz.",
+"±50Hz.",
+"±500Hz.",
+"±1000Hz."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "10B81J",
+"diff": "B",
+"ch": 8,
+"sub": 1,
+"chapter": "MĂSURĂTORI",
+"section": "EFECTUAREA MĂSURĂTORILOR",
+"page": 103,
+"q": "Se ştie că prin regulament (art.10) toleranţa maximă de frecvenţă permisă este de 0,05%. Exprimaţi această valoare în ppm.",
+"opts": [
+"5ppm.",
+"50ppm.",
+"500ppm",
+"5000ppm."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "02B82J",
+"diff": "B",
+"ch": 8,
+"sub": 2,
+"chapter": "MĂSURĂTORI",
+"section": "INSTRUMENTE DE MĂSURĂ",
+"page": 104,
+"q": "Ce fel de semnal produce un generator de tip \"marker de frecvenţă\"?",
+"opts": [
+"Un semnal dreptunghiular cu frecvenţa precis cunoscută şi menţinută.",
+"Un semnal vobulat pentru studiul răspunsului în frecvenţă a circuitelor.",
+"Un semnal al cărui spectru este uniform distribuit (zgomot alb).",
+"Un semnal al cărui spectru conţine componente cu frecvenţe generate la întâmplare, care simulează traficul în banda respectivă."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "03B82J",
+"diff": "B",
+"ch": 8,
+"sub": 2,
+"chapter": "MĂSURĂTORI",
+"section": "INSTRUMENTE DE MĂSURĂ",
+"page": 105,
+"q": "La ce foloseşte un generator de tip \"marker de frecvenţă\"?",
+"opts": [
+"Ca frcvenţmetru cu citire directă pentru semnale foarte slabe (cu nivel mic).",
+"pentru calibrarea în frecvenţă a receptoarelor sau a vobulatoarelor.",
+"Ca excitator pentru emiţătoarele cu modulaţie de frecvenţă (MF).",
+"Pentru măsurarea directă a lungimii de undă a semnalelor."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "04B82J",
+"diff": "B",
+"ch": 8,
+"sub": 2,
+"chapter": "MĂSURĂTORI",
+"section": "INSTRUMENTE DE MĂSURĂ",
+"page": 105,
+"q": "Ce altă denumire mai folosesc radioamatorii pentru generatorul de tip \"marker de frecvenţă\"?",
+"opts": [
+"Generator de zgomot alb.",
+"Generator vobulat (vobler).",
+"Calibrator cu cuarţ.",
+"Scală digitală."
+],
+"ans": 2,
+"img": []
+},
+{
+"id": "05B82K",
+"diff": "B",
+"ch": 8,
+"sub": 2,
+"chapter": "MĂSURĂTORI",
+"section": "INSTRUMENTE DE MĂSURĂ",
+"page": 105,
+"q": "Ce este un dip-metru?",
+"opts": [
+"Un generator de tip \"marker de frecvenţă\", asociat cu un voltmetru electronic.",
+"Un mic receptor asociat cu voltmetru electronic.pentru măsurarea nivelului.",
+"Un oscilator RC cu frecvenţă variabilă, căruia i se supraveghează regimul cu un indicator analogic",
+"Un oscilator LC cu frecvenţă variabilă, căruia i se supraveghează regimul cu un indicator analogic"
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "06B82K",
+"diff": "B",
+"ch": 8,
+"sub": 2,
+"chapter": "MĂSURĂTORI",
+"section": "INSTRUMENTE DE MĂSURĂ",
+"page": 105,
+"q": "care este utilizarea principală (tipică) a dip-metrului?",
+"opts": [
+"Măsurarea precisă a intensităţii câmpului electromagnetic.",
+"Măsurarea precisă a frecvenţei semnalelor slabe (cu nivel mic).",
+"Măsurarea aproximativă a puterii reflectate în circuite ne adaptate.",
+"Măsurarea aproximativă a frecvenţei de rezonanţă a circuitelor."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01B91J",
+"diff": "B",
+"ch": 9,
+"sub": 1,
+"chapter": "INTERFERENŢE",
+"section": "INTERFERENŢE SI IMUNITATE",
+"page": 106,
+"q": "Care din aparatele menţionate în continuare este cel mai probabil să constitue un perturbator de RF \"de bandă largă\"?",
+"opts": [
+"Întrerupător de perete pentru iluminat.",
+"Lampă (bec) cu incandescenţă.",
+"Telefon celular.",
+"Bormaşină electrică de mână cu comutaţie proastă (colector/ perii defecte)."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "02B91J",
+"diff": "B",
+"ch": 9,
+"sub": 1,
+"chapter": "INTERFERENŢE",
+"section": "INTERFERENŢE SI IMUNITATE",
+"page": 106,
+"q": "Care din aparatele menţionate în continuare este cel mai probabil să constitue un perturbator de RF \"de bandă largă\"?",
+"opts": [
+"Aspirator de praf cu comutaţie proastă (colector/ perii defecte).",
+"Lampă (bec) cu incandescenţă.",
+"Telefon celular.",
+"Întrerupător de perete pentru iluminat."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "03B91J",
+"diff": "B",
+"ch": 9,
+"sub": 1,
+"chapter": "INTERFERENŢE",
+"section": "INTERFERENŢE SI IMUNITATE",
+"page": 106,
+"q": "Care din aparatele menţionate în continuare este cel mai probabil să constitue un perturbator de RF \"de bandă largă\"?",
+"opts": [
+"Întrerupător de perete pentru iluminat.",
+"Uscător de păr cu comutaţie proastă (colector/ perii defecte).",
+"Telefon celular.",
+"Lampă (bec) cu incandescenţă."
+],
+"ans": 1,
+"img": []
+},
+{
+"id": "05B91",
+"diff": "B",
+"ch": 9,
+"sub": 1,
+"chapter": "INTERFERENŢE",
+"section": "INTERFERENŢE SI IMUNITATE",
+"page": 106,
+"q": "Ce gen de perturbaţii este cel mai probabil (şi caracteristic) dacă într-un receptor TV perturbatorul de RF pătrunde direct în modulul de FI (calea comună)?",
+"opts": [
+"Imaginea este perturbată.",
+"Numai sunetul este perturbat.",
+"Canalele se comută haotic.",
+"Recepţia este total blocată."
+],
+"ans": 0,
+"img": []
+},
+{
+"id": "09B91",
+"diff": "B",
+"ch": 9,
+"sub": 1,
+"chapter": "INTERFERENŢE",
+"section": "INTERFERENŢE SI IMUNITATE",
+"page": 107,
+"q": "Ce se înţelege prin \"Compatibilitate Electromagnetică\"? (Alegeţi răspunsul cel mai complect.)",
+"opts": [
+"Situaţia în care polarizarea antenei de recepţie corespunde cu polarizarea undei recepţionate.",
+"Situaţia în care polarizarea undei directe corespunde cu polarizarea undei reflectate.",
+"Situaţia în care polarizarea undelor emise corespunde celei optime pentru propagarea pe traseul respectiv.",
+"Situaţia în care echipamentele (aparatele) de RF care funcţionează în vecinătate nu se perturbă reciproc."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "01B92",
+"diff": "B",
+"ch": 9,
+"sub": 2,
+"chapter": "INTERFERENŢE",
+"section": "CAUZELE INTERFERENŢELOR IN ECHIPAMENTE ELECTRONICE",
+"page": 107,
+"q": "O emisiune cu semnal pur sinusoidal:",
+"opts": [
+"Nu produce niciodată interferenţe.",
+"Poate conţine armonice care să producă interferenţe.",
+"Poate conţine semnale ne dorite, care să producă interferenţe.",
+"Poate produce interferenţe."
+],
+"ans": 3,
+"img": []
+},
+{
+"id": "02B93",
+"diff": "B",
+"ch": 9,
+"sub": 3,
+"chapter": "INTERFERENŢE",
+"section": "MASURI IMPOTRIVA INTERFERENŢELOR",
+"page": 109,
+"q": "Care este prima măsură pe care se recomandă să o luaţi dacă sunteţi sesizat că perturbaţi în vecinătate?",
+"opts": [
+"Vă asiguraţi că în locuinţa dumneavoastră nu produceţi asemenea perturbaţii.",
+"Deconectaţi de la reţea echipamentele proprii de emisie.",
+"Anunţaţi telefonic serviciul de protecţie a radiorecepţiei.",
+"Căutaţi să identificaţi care este radioamatorul din vecinătate care perturbă."
+],
+"ans": 0,
+"img": []
+}
+]

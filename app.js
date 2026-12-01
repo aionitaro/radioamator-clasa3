@@ -79,7 +79,20 @@ function qHTML(p,q,num,mode){
   q.o.forEach(function(o,i){h+='<button class="opt" data-i="'+i+'"><span class="n">'+(i+1)+')</span><span>'+esc(o)+'</span></button>';});
   return h+'<div class="fb"></div></div>';
 }
-function srcHTML(q){return '<div class="src">Sursa: '+esc(q.src)+'</div>';}
+function srcHTML(q){return explHTML(q)+'<div class="src">Sursa întrebării: '+esc(q.src)+'</div>';}
+function explHTML(q){
+  if(!q.e)return '';
+  var lines=String(q.e).split('\n'),h='',ul=false;
+  lines.forEach(function(l){
+    l=l.trim(); if(!l)return;
+    if(l.charAt(0)==='•'){if(!ul){h+='<ul>';ul=true;}h+='<li>'+fmtLine(l.slice(1).trim())+'</li>';return;}
+    if(ul){h+='</ul>';ul=false;}
+    h+='<p>'+fmtLine(l)+'</p>';
+  });
+  if(ul)h+='</ul>';
+  return '<details class="expl" open><summary>Explicație</summary>'+h+'<p class="small muted">Explicație scrisă de Claude pentru învățare. Nu face parte din lista oficială ANCOM. Formulele sunt cele standard din electrotehnică; regulile au trimitere la sursă.</p></details>';
+}
+function fmtLine(l){var e=esc(l);return e.replace(/^(Noțiunea[^:]*:|De ce [^:]{1,40}:|Calcul[^:]{0,20}:|Formula[^:]{0,20}:|Pas(ul)? \d[^:]{0,40}:|Capcana:|Truc:|Regula[^:]{0,40}:|Cum [^:]{1,40}:|În figură:|Fapt de reținut:|Atenție:|Observație:|Context:|Intuitiv:|Verificare:|Raționament:|În practică:|Legătura cu radioul:|Răspunsul[^:]{0,20}:|Aici[^:]{0,5})/,'<b>$1</b>');}
 
 function viewPractice(k,sel){
   var p=probe(k); if(!p||!p.questions.length)return viewHome();
@@ -94,14 +107,17 @@ function viewPractice(k,sel){
     if(i>=qs.length){app.innerHTML='<p><a href="#proba-'+k+'">← Înapoi</a></p><h1>Gata!</h1><p class="big">'+ok+' / '+done+' corecte</p><div class="row"><a class="btn" href="#proba-'+k+'">Înapoi la probă</a><a class="btn ghost" href="#exersa-'+k+'-wrong">Reia greșelile</a></div>';return;}
     var q=qs[i];
     app.innerHTML='<p><a href="#proba-'+k+'">← '+esc(p.name)+'</a></p><div class="row" style="justify-content:space-between"><b>'+esc(label)+'</b><span class="muted small">Întrebarea '+(i+1)+' din '+qs.length+' · '+ok+' corecte</span></div>'+qHTML(p,q,0)+
-      '<div class="row"><button class="btn" id="next" disabled>Următoarea</button><button class="btn ghost" id="skip">Sari peste</button></div>';
+      '<div class="row"><button class="btn" id="next" disabled>Următoarea</button><button class="btn ghost" id="idk">Nu știu, arată-mi</button><button class="btn ghost" id="skip">Sari peste</button></div>';
     var box=app.querySelector('.q');
-    box.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){
-      var a=+b.dataset.i, good=a===q.a; record(p,q,good); done++; if(good)ok++;
+    function answer(a){
+      var good=a===q.a; record(p,q,good); done++; if(good)ok++;
       box.querySelectorAll('.opt').forEach(function(x){x.disabled=true;var j=+x.dataset.i;if(j===q.a)x.classList.add('right');else if(j===a)x.classList.add('wrong');});
       box.querySelector('.fb').innerHTML='<p><b style="color:var(--'+(good?'ok':'bad')+')">'+(good?'Corect.':'Greșit.')+'</b> Răspunsul corect este '+(q.a+1)+'.</p>'+srcHTML(q);
-      var n=document.getElementById('next');n.disabled=false;n.focus();
-    };});
+      if(a<0)box.querySelector('.fb').innerHTML=box.querySelector('.fb').innerHTML.replace('<b style="color:var(--bad)">Greșit.</b>','<b>Hai să vedem.</b>');
+      var n=document.getElementById('next');n.disabled=false;document.getElementById('idk').disabled=true;document.getElementById('skip').disabled=true;n.focus({preventScroll:true});
+    }
+    box.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){answer(+b.dataset.i);};});
+    document.getElementById('idk').onclick=function(){answer(-1);};
     document.getElementById('next').onclick=function(){i++;render();window.scrollTo(0,0);};
     document.getElementById('skip').onclick=function(){i++;render();window.scrollTo(0,0);};
   }
@@ -184,11 +200,12 @@ function viewAbout(){
   '<li><b>Electronică și radiotehnică</b>: '+c.rt+' întrebări din „Listă de subiecte … proba de electronică şi radiotehnică” (ANCOM, 09.02.2017), doar gradele de dificultate A și B, singurele valabile pentru clasa a III-a (pag. 2 a listei). Răspunsul corect este cel marcat cu „@” în listă. Figurile sunt decupate din PDF.</li>'+
   '<li><b>Reguli și proceduri de operare</b>: '+c.op+' întrebări <i>generate</i> din „Proceduri recomandate în traficul de radioamator”, din Programa CEPT Novice (cap. B: alfabet fonetic, cod Q, prescurtări) și din Decizia ANCOM 245/2017 (indicative, anexa cap. IV).</li>'+
   '<li><b>Reglementări</b>: '+c.rg+' întrebări <i>generate</i> din Decizia ANCOM 245/2017 (versiune consolidată neoficial 31.03.2022) și Legea 356/2018.</li>'+
-  '<li><b>Protecția muncii</b>: nu există încă întrebări, pentru că nu am o sursă oficială în materialele proiectului.</li></ul>'+
+  '<li><b>Protecția muncii</b>: nu există încă întrebări, pentru că nu am o sursă oficială în materialele proiectului.</li>'+
+  '<li><b>Explicații</b>: fiecare întrebare are o explicație pentru începători (noțiunea de bază, de ce răspunsul e corect, calculul pas cu pas). Explicațiile sunt scrise de Claude, nu de ANCOM. La radiotehnică se bazează pe formulele standard (legea lui Ohm, P = U·I, f = 1/T etc.), iar la proceduri și reglementări pe articolele citate. Unde am interpretat o figură, scrie explicit.</li></ul>'+
   '<h2>Limite cunoscute</h2><ul>'+
   '<li>Întrebările generate nu sunt subiectele reale de examen. Ele acoperă doar ce scrie în documentele de mai sus.</li>'+
   '<li>Lipsesc din surse: Regulamentul Radiocomunicațiilor UIT (art. 25, regiuni), Recomandarea CEPT ECC (05)06 și planurile de benzi IARU, care apar în programă.</li>'+
-  '<li>Câteva simboluri din PDF (de ex. λ) au fost reconstruite automat; dacă o întrebare pare ciudată, verifică pagina indicată în listă.</li>'+
+  '<li>Câteva simboluri din PDF (de ex. λ) au fost reconstruite automat; dacă o întrebare pare ciudată, verifică pagina indicată în listă.</li><li>Unde figura din listă e ambiguă (de ex. simbolurile de amplificator 01B28J/04B28J), explicația spune asta și păstrează răspunsul oficial.</li>'+
   '<li>Selecția întrebărilor la examenul simulat este aleatorie; nu știm cum alege ANCOM întrebările pe capitole.</li></ul>'+
   '<p class="small muted">Versiune date: '+esc(B.version)+'</p>';
 }

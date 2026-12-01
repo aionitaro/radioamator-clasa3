@@ -69,3 +69,9 @@ h2{font-size:1.15rem;margin:1.2em 0 .5em}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
 td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
 @media (max-width:520px){h1{font-size:1.3rem}}
+
+.expl{margin-top:10px;background:var(--sel);border-radius:10px;padding:10px 12px}
+.expl summary{font-weight:700;cursor:pointer}
+.expl p{margin:.5em 0}
+.expl ul{margin:.4em 0;padding-left:1.2em}
+.expl li{margin:.2em 0}

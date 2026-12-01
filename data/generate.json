@@ -1,0 +1,1658 @@
+{
+"proceduri": [
+{
+"id": "P01",
+"q": "Într-un apel general (CQ) în telegrafie, de câte ori se repetă cel mult cuvântul CQ?",
+"opts": [
+"De cel mult zece ori",
+"O singură dată",
+"De cel mult trei ori",
+"De cel mult cinci ori"
+],
+"ans": 2,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 1 alin. (2) lit. a)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P02",
+"q": "Cu ce literă se încheie apelul general în traficul radiotelegrafic?",
+"opts": [
+"SK",
+"AR",
+"R",
+"K (invitaţie la transmitere)"
+],
+"ans": 3,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 1 alin. (2) lit. d)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P03",
+"q": "Care este ordinea corectă a elementelor unui apel general?",
+"opts": [
+"Indicativul propriu, DE, CQ, K",
+"CQ, DE, indicativul stației care cheamă, K",
+"DE, CQ, indicativul propriu, AR",
+"CQ, indicativul propriu, SK"
+],
+"ans": 1,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 1 alin. (2)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P04",
+"q": "Ce se poate adăuga la cuvântul CQ atunci când se cheamă stații aflate la mare distanță?",
+"opts": [
+"Cuvântul TEST",
+"Litera R",
+"Cuvântul DX",
+"Cuvântul QRZ"
+],
+"ans": 2,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 1 alin. (3)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P05",
+"q": "În cadrul concursurilor, cuvântul CQ poate fi înlocuit cu:",
+"opts": [
+"Prescurtarea SK",
+"Un cuvânt caracteristic concursului (TEST, CONTEST etc.), conform regulamentului acestuia",
+"Codul QRRR",
+"Nu poate fi înlocuit niciodată"
+],
+"ans": 1,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 1 alin. (4)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P06",
+"q": "Care este ordinea elementelor unui apel cu adresă (către o anumită stație)?",
+"opts": [
+"CQ, DE, indicativul stației chemate, K",
+"Indicativul stației chemate, K, indicativul propriu, SK",
+"Indicativul stației chemate, DE, indicativul stației care cheamă, K",
+"Indicativul stației care cheamă, DE, indicativul stației chemate, K"
+],
+"ans": 2,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 1 alin. (5)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P07",
+"q": "Când condițiile de stabilire a legăturii sunt dificile, apelul poate fi repetat de cel mult:",
+"opts": [
+"Trei ori",
+"Oricâte ori, fără limită",
+"Cinci ori",
+"Zece ori"
+],
+"ans": 3,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 1 alin. (6)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P08",
+"q": "Care este ordinea elementelor răspunsului la un apel?",
+"opts": [
+"R, DE, indicativul propriu, SK",
+"Indicativul stației care a chemat, DE, indicativul stației chemate (propriu), K",
+"CQ, DE, indicativul propriu, K",
+"Indicativul propriu, DE, indicativul stației care a chemat, K"
+],
+"ans": 1,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 2 alin. (1)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P09",
+"q": "Ce trebuie să conțină obligatoriu începutul și sfârșitul unui mesaj?",
+"opts": [
+"Numai indicativul propriu",
+"Ora UTC și frecvența",
+"Indicativul corespondentului, cuvântul DE și indicativul propriu",
+"Raportul RST"
+],
+"ans": 2,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 2 alin. (3)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P10",
+"q": "În ce limbă se poate desfășura traficul de radioamator, conform procedurilor recomandate?",
+"opts": [
+"Numai în limba română",
+"Numai în română sau engleză",
+"Numai în limba engleză",
+"În orice limbă"
+],
+"ans": 3,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 2 alin. (4)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P11",
+"q": "Ce înseamnă lucrul „BK”?",
+"opts": [
+"Confirmarea recepției unui mesaj de primejdie",
+"Break-in (întrerupere) – trecerea rapidă de la o stație la alta",
+"Sfârșitul legăturii",
+"Apel general"
+],
+"ans": 1,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 2 alin. (5); Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P12",
+"q": "În schimburile foarte scurte de mesaje, în special în concursuri:",
+"opts": [
+"Se folosește obligatoriu QRRR",
+"Nu se mai transmite niciodată indicativul",
+"Se transmite obligatoriu CQ de trei ori",
+"Se poate omite preambulul, intrându-se direct în conținutul mesajului"
+],
+"ans": 3,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 2 alin. (6)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P13",
+"q": "La sfârșitul legăturii, fiecare stație transmite: indicativul corespondentului, DE, indicativul propriu și:",
+"opts": [
+"QRRR",
+"BK",
+"SK (sfârșit de transmitere), transmis legat",
+"K"
+],
+"ans": 2,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 3 alin. (1)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P14",
+"q": "Ce prescurtare se poate folosi în locul lui K pentru a evita răspunsul altei stații decât cea chemată?",
+"opts": [
+"KK",
+"AR",
+"KN",
+"SK"
+],
+"ans": 2,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 1, pct. 3 alin. (2)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P15",
+"q": "În traficul radiotelefonic, literele indicativelor de apel se exprimă:",
+"opts": [
+"Folosind codul Morse",
+"Folosind codul Q",
+"Doar prin pronunția românească a literelor",
+"Folosind alfabetul fonetic internațional"
+],
+"ans": 3,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 2, pct. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "P16",
+"q": "În traficul de primejdie, expresia CQ din apelul general se înlocuiește cu:",
+"opts": [
+"QRRR, emisă de trei ori",
+"SOS, emisă de trei ori",
+"MAYDAY, emisă de trei ori",
+"CQ DX"
+],
+"ans": 0,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 3, pct. 5 alin. (1)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P17",
+"q": "La răspunsul la un apel de primejdie, înainte de litera K se introduce:",
+"opts": [
+"RRR urmat de QRRR",
+"SK",
+"SOS",
+"QSL"
+],
+"ans": 0,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 3, pct. 5 alin. (3)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P18",
+"q": "Ce face un radioamator care recepționează un mesaj de primejdie într-o bandă de radioamator?",
+"opts": [
+"Schimbă frecvența pentru a nu bruia",
+"Întrerupe imediat emisia proprie, ia notă de mesaj și, dacă nicio altă stație nu răspunde, răspunde el însuși",
+"Continuă legătura în curs și ignoră mesajul",
+"Transmite imediat SOS pe aceeași frecvență"
+],
+"ans": 1,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 3, pct. 5 alin. (4)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P19",
+"q": "Ce face un radioamator care recepționează un mesaj de primejdie în afara benzilor de radioamator, dacă mesajul nu primește răspuns?",
+"opts": [
+"Retransmite mesajul pe 145,225 MHz cu SOS",
+"Transmite telefonic conținutul mesajului organelor competente",
+"Ignoră mesajul",
+"Răspunde prin emisie pe frecvența respectivă"
+],
+"ans": 1,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 3, pct. 5 alin. (5)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P20",
+"q": "Ce expresii le sunt interzise radioamatorilor, fiind rezervate serviciilor mobil maritim și aeronautic?",
+"opts": [
+"SK și KN",
+"QRRR și RRR",
+"CQ și DX",
+"SOS și MAYDAY"
+],
+"ans": 3,
+"src": "Proceduri recomandate în traficul de radioamator (document încărcat), secț. 3, pct. 5 alin. (6)",
+"expl": "",
+"gen": true
+},
+{
+"id": "P21",
+"q": "Cum se spune litera „Q” în alfabetul fonetic internațional?",
+"opts": [
+"Quebec",
+"Quintal",
+"Queen",
+"Quito"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.1",
+"expl": "",
+"gen": true
+},
+{
+"id": "P22",
+"q": "Cum se spune litera „W” în alfabetul fonetic internațional?",
+"opts": [
+"Washington",
+"Whiskey",
+"William",
+"Wolf"
+],
+"ans": 1,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.1",
+"expl": "",
+"gen": true
+},
+{
+"id": "P23",
+"q": "Cum se rostește prefixul „YO” în alfabetul fonetic?",
+"opts": [
+"Yankee Orange",
+"Yellow Ocean",
+"York Oslo",
+"Yankee Oscar"
+],
+"ans": 3,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.1; Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 4 alin. (1), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P24",
+"q": "Ce cuvânt de cod corespunde literei „J”?",
+"opts": [
+"Japan",
+"Juliett",
+"Jupiter",
+"Jack"
+],
+"ans": 1,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.1",
+"expl": "",
+"gen": true
+},
+{
+"id": "P25",
+"q": "Ce cuvânt de cod corespunde literei „K”?",
+"opts": [
+"Kentucky",
+"Kilo",
+"King",
+"Karl"
+],
+"ans": 1,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.1",
+"expl": "",
+"gen": true
+},
+{
+"id": "P26",
+"q": "Ce cuvânt de cod corespunde literei „X”?",
+"opts": [
+"Xantia",
+"Xenon",
+"Xylofon",
+"X-ray"
+],
+"ans": 3,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.1",
+"expl": "",
+"gen": true
+},
+{
+"id": "P27",
+"q": "Ce înseamnă codul Q „QRM” (ca răspuns)?",
+"opts": [
+"Sunt interferat (de alte stații)",
+"Sunt deranjat de paraziți atmosferici",
+"Semnalele au fading",
+"Micșorez puterea"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P28",
+"q": "Ce înseamnă codul Q „QRN”?",
+"opts": [
+"Sunt deranjat de paraziți atmosferici",
+"Sunt interferat de alte stații",
+"Încetez transmisia",
+"Sunt gata"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P29",
+"q": "Ce întrebare corespunde codului „QRP?”",
+"opts": [
+"Să transmit mai rar?",
+"Să măresc puterea emițătorului?",
+"Care este poziția dvs.?",
+"Să micșorez puterea emițătorului?"
+],
+"ans": 3,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P30",
+"q": "Ce întrebare corespunde codului „QRO?”",
+"opts": [
+"Să micșorez puterea emițătorului?",
+"Să măresc puterea emițătorului?",
+"Sunteți gata?",
+"De cine sunt chemat?"
+],
+"ans": 1,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P31",
+"q": "Ce înseamnă „QRT”?",
+"opts": [
+"Vă confirm recepția",
+"Transmiteți mai rar",
+"Schimb frecvența",
+"Încetez transmisia"
+],
+"ans": 3,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P32",
+"q": "Ce întrebare corespunde codului „QRZ?”",
+"opts": [
+"De cine sunt chemat?",
+"Care este inteligibilitatea semnalelor mele?",
+"Sunteți gata?",
+"Când mă veți chema din nou?"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P33",
+"q": "Ce înseamnă „QSB”?",
+"opts": [
+"Recepție confirmată",
+"Semnalele sunt interferate",
+"Semnalele au fading",
+"Semnalele sunt puternice"
+],
+"ans": 2,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P34",
+"q": "Ce înseamnă „QSL”?",
+"opts": [
+"Schimb frecvența",
+"Sunt gata",
+"Vă confirm recepția",
+"Încetez transmisia"
+],
+"ans": 2,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P35",
+"q": "Ce înseamnă „QSY”?",
+"opts": [
+"Micșorez puterea",
+"Transmit mai rar",
+"Schimb transmisia pe o altă frecvență",
+"Pot comunica direct cu …"
+],
+"ans": 2,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P36",
+"q": "Ce înseamnă „QTH”?",
+"opts": [
+"Ora exactă",
+"Numele operatorului",
+"Poziția (amplasamentul) stației",
+"Inteligibilitatea semnalului"
+],
+"ans": 2,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P37",
+"q": "Ce înseamnă „QRS?”",
+"opts": [
+"Să transmit mai rar?",
+"Să măresc puterea?",
+"Să încetez transmisia?",
+"Sunteți gata?"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P38",
+"q": "Ce întrebare corespunde codului „QRV?”",
+"opts": [
+"Când mă veți chema din nou?",
+"Sunteți interferat?",
+"Puteți confirma recepția?",
+"Sunteți gata?"
+],
+"ans": 3,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P39",
+"q": "Ce înseamnă prescurtarea „73”?",
+"opts": [
+"Salutări",
+"Sărutări",
+"Mulțumesc",
+"La revedere"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P40",
+"q": "Ce înseamnă prescurtarea „TNX” (sau TKS)?",
+"opts": [
+"Mulțumesc",
+"Recepționat",
+"Pe curând",
+"Vă rog"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P41",
+"q": "Ce înseamnă prescurtarea „PSE”?",
+"opts": [
+"Vă rog",
+"Mesaj",
+"Prieten",
+"Foarte"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P42",
+"q": "Ce înseamnă „RST”?",
+"opts": [
+"Repetați semnalul de test",
+"Raport de stație terestră",
+"Raport pentru inteligibilitatea, tăria și tonul semnalului",
+"Recepționat, sfârșit, transmisie"
+],
+"ans": 2,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P43",
+"q": "Ce înseamnă „CQ”?",
+"opts": [
+"Apel de primejdie",
+"Sfârșitul transmisiunii",
+"Apel general către toate stațiile",
+"Confirmarea recepției"
+],
+"ans": 2,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P44",
+"q": "Ce înseamnă „DX”?",
+"opts": [
+"Recepție slabă",
+"Defecțiune la emițător",
+"Distanță mare (de obicei de pe alt continent)",
+"Stație de radioclub"
+],
+"ans": 2,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P45",
+"q": "Ce înseamnă „OM”?",
+"opts": [
+"Prieten",
+"Bună dimineața",
+"Om de serviciu",
+"Operator mobil"
+],
+"ans": 0,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P46",
+"q": "Ce înseamnă prescurtarea „R”?",
+"opts": [
+"Receptor",
+"Repetați",
+"Radioclub",
+"Recepționat"
+],
+"ans": 3,
+"src": "Programa de examinare CEPT Novice (ANCOM), cap. B.3",
+"expl": "",
+"gen": true
+},
+{
+"id": "P47",
+"q": "Cum se compune indicativul de apel al unui radioamator român (stație individuală)?",
+"opts": [
+"Prefixul „YO”, cifra zonei de domiciliu și un sufix de una–trei litere",
+"Prefixul „RO”, numărul autorizației și inițialele",
+"Cifra județului urmată de prefixul „YO”",
+"Prefixul „YO” și numele de familie"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 4 alin. (1), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P48",
+"q": "Ce cifră de zonă are un radioamator cu domiciliul în București sau Ilfov?",
+"opts": [
+"9",
+"3",
+"2",
+"1"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 4 alin. (3) lit. b), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "P49",
+"q": "Ce adaugă după bară („/”) un radioamator care lucrează cu o stație portabilă terestră?",
+"opts": [
+"P",
+"M",
+"MM",
+"AM"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 5 lit. d), p. 13",
+"expl": "",
+"gen": true
+},
+{
+"id": "P50",
+"q": "Ce adaugă după bară („/”) un radioamator care lucrează dintr-o stație mobilă terestră (de ex. autoturism)?",
+"opts": [
+"M",
+"MM",
+"P",
+"AM"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 5 lit. c), p. 13",
+"expl": "",
+"gen": true
+},
+{
+"id": "P51",
+"q": "Ce indică sufixul „/MM” după indicativ?",
+"opts": [
+"Stație portabilă",
+"Stație mobilă terestră",
+"Stație mobilă aeronautică",
+"Stație mobilă maritimă sau fluvială"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 5 lit. a), p. 13",
+"expl": "",
+"gen": true
+},
+{
+"id": "P52",
+"q": "La o emisie de durată mai lungă, la ce interval maxim trebuie repetat indicativul de apel?",
+"opts": [
+"5 minute",
+"15 minute",
+"30 minute",
+"10 minute"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 3, p. 13",
+"expl": "",
+"gen": true
+},
+{
+"id": "P53",
+"q": "Ce trebuie să verifice un radioamator înainte de a transmite semnale de test pentru reglarea emițătorului?",
+"opts": [
+"Că puterea este de cel puțin 100 W",
+"Că nu va crea interferențe unei legături radio existente",
+"Că a anunțat testul pe 145,225 MHz",
+"Că are acordul ANCOM pentru fiecare test"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 18 lit. a), p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "P54",
+"q": "Dacă semnalele de test interferează totuși o legătură existentă, transmiterea lor:",
+"opts": [
+"Încetează doar la cererea ANCOM",
+"Continuă dacă puterea este sub 10 W",
+"Continuă până la terminarea reglajului",
+"Încetează la prima cerere a oricăruia dintre radioamatorii din legătura interferată"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 18 lit. b), p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "P55",
+"q": "Pe o stație repetoare, ce trafic are prioritate maximă?",
+"opts": [
+"Apelurile de pe stații fixe",
+"Apelurile de concurs",
+"Apelurile radiocluburilor",
+"Traficul de urgență declarat ca atare"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 28 lit. a), p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "P56",
+"q": "Pe o stație repetoare, apelul inițiat de pe o stație mobilă are prioritate față de:",
+"opts": [
+"Apelurile de urgență ale stațiilor portabile",
+"Nu are nicio prioritate",
+"Apelurile de urgență",
+"Apelurile provenite de pe stații fixe"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 28 lit. c), p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "P57",
+"q": "De ce lasă stațiile pauze între transmisii pe o stație repetoare?",
+"opts": [
+"Pentru că așa cere procedura de concurs",
+"Pentru a răci emițătorul repetorului",
+"Pentru a economisi energia bateriilor",
+"Pentru a permite și altor stații să facă apeluri"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 29, p. 15",
+"expl": "",
+"gen": true
+},
+{
+"id": "P58",
+"q": "Cum își poate forma indicativul un radioamator care operează o stație de radioclub?",
+"opts": [
+"Indicativul radioclubului, sau indicativul radioclubului / indicativul propriu",
+"Orice indicativ liber din callbook",
+"Indicativul propriu / KLUB",
+"Numai indicativul propriu, fără nicio condiție"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 8, p. 13",
+"expl": "",
+"gen": true
+}
+],
+"reglementari": [
+{
+"id": "R01",
+"q": "Câte clase de certificate de radioamator există în România?",
+"opts": [
+"4",
+"2",
+"5",
+"3"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 10 alin. (1), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R02",
+"q": "Certificatul de radioamator clasa a III-a este echivalent cu:",
+"opts": [
+"Certificatul HAREC",
+"Certificatul CEPT Entry-Class",
+"Certificatul CEPT Novice",
+"Nu are echivalent CEPT"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 10 alin. (3), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R03",
+"q": "Certificatele de clasa I și a II-a sunt echivalente cu:",
+"opts": [
+"HAREC",
+"CEPT Entry-Class",
+"CEPT Novice",
+"Nu au echivalent"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 10 alin. (2), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R04",
+"q": "Certificatul de clasa a IV-a este echivalent cu:",
+"opts": [
+"HAREC",
+"CEPT Entry-Class",
+"CEPT Novice",
+"Certificatul de operator SMT"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 10 alin. (4), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R05",
+"q": "Cât de des se organizează examenele de radioamator (sesiunile obișnuite)?",
+"opts": [
+"Anual",
+"Trimestrial",
+"Semestrial",
+"Lunar"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 11 alin. (1), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R06",
+"q": "Cu cât timp înainte de examen se transmite formularul de înscriere?",
+"opts": [
+"Cu cel puțin 3 luni",
+"Cu cel puțin 5 zile lucrătoare",
+"Cu cel puțin 30 de zile",
+"Cu cel puțin 24 de ore"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 12 alin. (2), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R07",
+"q": "Pentru ce clasă se poate înscrie un candidat care nu a împlinit 14 ani?",
+"opts": [
+"Pentru orice clasă",
+"Pentru clasa a III-a sau a IV-a",
+"Nu se poate înscrie deloc",
+"Numai pentru clasa a IV-a"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 12 alin. (7), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R08",
+"q": "Ce condiție trebuie îndeplinită pentru a fi declarat „admis” la examen?",
+"opts": [
+"Promovarea probei de radiotehnică",
+"Promovarea tuturor probelor pentru clasa respectivă",
+"Promovarea a cel puțin trei probe din patru",
+"Media probelor de cel puțin 7"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 13 alin. (1), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R09",
+"q": "În cât timp poate fi repetată o probă nepromovată?",
+"opts": [
+"În maximum 30 de zile",
+"În maximum 1 an de la susținerea inițială",
+"Numai în sesiunea imediat următoare",
+"În maximum 5 ani"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 13 alin. (2), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R10",
+"q": "La examenul pentru clasa a III-a, câte întrebări are proba de electronică și radiotehnică și câte răspunsuri corecte trebuie pentru promovare?",
+"opts": [
+"16 întrebări, minimum 12 corecte",
+"20 de întrebări, minimum 15 corecte",
+"16 întrebări, minimum 8 corecte",
+"10 întrebări, minimum 7 corecte"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 14 alin. (2) lit. a), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R11",
+"q": "La examenul pentru clasa a III-a, câte întrebări are proba de reglementări interne și internaționale și care este minimul pentru promovare?",
+"opts": [
+"8 întrebări, minimum 6 corecte",
+"20 de întrebări, minimum 15 corecte",
+"20 de întrebări, minimum 10 corecte",
+"25 de întrebări, minimum 20 corecte"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 14 alin. (2) lit. d), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R12",
+"q": "La examenul pentru clasa a III-a, proba de reguli și proceduri de operare are:",
+"opts": [
+"10 întrebări, minimum 7 corecte",
+"8 întrebări, minimum 6 corecte",
+"8 întrebări, minimum 4 corecte",
+"16 întrebări, minimum 12 corecte"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 14 alin. (2) lit. c), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R13",
+"q": "La examenul pentru clasa a III-a, proba de protecția muncii are:",
+"opts": [
+"20 de întrebări, minimum 15 corecte",
+"10 întrebări, minimum 5 corecte",
+"10 întrebări, minimum 7 corecte",
+"8 întrebări, minimum 6 corecte"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 14 alin. (2) lit. b), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R14",
+"q": "Câte variante de răspuns are fiecare întrebare de examen?",
+"opts": [
+"Patru, dintre care pot fi mai multe corecte",
+"Cinci, dintre care una corectă",
+"Patru, dintre care numai una este corectă și completă",
+"Trei, dintre care una corectă"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 14 alin. (4), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R15",
+"q": "În ce termen se depun contestațiile privind rezultatele probelor?",
+"opts": [
+"15 zile lucrătoare",
+"3 zile lucrătoare de la publicarea rezultatelor",
+"24 de ore",
+"30 de zile calendaristice"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 15 alin. (2), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R16",
+"q": "Care este durata de valabilitate a autorizației de radioamator?",
+"opts": [
+"10 ani",
+"3 ani",
+"1 an",
+"5 ani"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 17 alin. (2), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R17",
+"q": "Cine poate desfășura activitate în serviciul de amator?",
+"opts": [
+"Numai membrii unui radioclub",
+"Orice persoană care deține un certificat de radioamator, fără autorizație",
+"Numai persoanele care dețin autorizație de radioamator și au domiciliul ori reședința în România",
+"Orice persoană majoră"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 17 alin. (1), p. 4",
+"expl": "",
+"gen": true
+},
+{
+"id": "R18",
+"q": "Pentru a obține autorizația de radioamator clasa a III-a, solicitantul trebuie să dețină:",
+"opts": [
+"Certificatul de radioamator clasa a III-a",
+"Autorizația de clasa a IV-a de cel puțin 12 luni",
+"Certificatul HAREC",
+"Recomandarea unui radioclub"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 20 alin. (2), p. 5",
+"expl": "",
+"gen": true
+},
+{
+"id": "R19",
+"q": "Pentru a se prezenta la examenul de clasa a II-a, candidatul trebuie să dețină autorizația de clasa a III-a obținută cu cel puțin:",
+"opts": [
+"6 luni înainte",
+"Nu există o asemenea condiție",
+"12 luni înainte de examen",
+"24 de luni înainte"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 12 alin. (5), p. 3",
+"expl": "",
+"gen": true
+},
+{
+"id": "R20",
+"q": "Ce clasă de autorizare este necesară pentru un indicativ cu sufix de două litere?",
+"opts": [
+"Orice clasă",
+"Clasa a III-a",
+"Numai clasa a IV-a",
+"Clasa I-a sau a II-a"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 5 alin. (3) lit. b), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "R21",
+"q": "Cum este sufixul indicativului unei autorizații de radioclub?",
+"opts": [
+"O literă, cu prefixul „YP”",
+"Trei litere, prima fiind „K”, cu prefixul obligatoriu „YO”",
+"Trei cifre",
+"Două litere, prima fiind „K”"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 4 alin. (5), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "R22",
+"q": "Prima literă a sufixului unei autorizații individuale de radioamator NU poate fi:",
+"opts": [
+"A",
+"K",
+"Y",
+"O"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 4 alin. (4), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "R23",
+"q": "Ce prefixe pot conține indicativele de apel speciale?",
+"opts": [
+"YP, YQ, YR (sau YO urmat de cifra 0 sau 1)",
+"Numai YO",
+"YU, YT",
+"RO, RM"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 4 alin. (2), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "R24",
+"q": "Cu cât timp înainte se depune cererea pentru un indicativ special?",
+"opts": [
+"Cu minimum 5 zile lucrătoare",
+"În ziua evenimentului",
+"Cu minimum 6 luni",
+"Cu minimum 30 de zile înainte de data de la care se solicită"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 6 alin. (3), p. 2",
+"expl": "",
+"gen": true
+},
+{
+"id": "R25",
+"q": "Când se înaintează cererea de prelungire a autorizației de radioamator?",
+"opts": [
+"Oricând, după expirare",
+"Cu cel puțin 30 de zile înainte de expirare, dar nu mai devreme de 6 luni",
+"Cu cel puțin 1 an înainte de expirare",
+"În ultima zi de valabilitate"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 29 alin. (2), p. 7",
+"expl": "",
+"gen": true
+},
+{
+"id": "R26",
+"q": "Ce se întâmplă cu indicativul radioamatorului care nu a cerut prelungirea în termen?",
+"opts": [
+"Se anulează definitiv",
+"Se atribuie imediat altei persoane",
+"Îi rămâne rezervat 5 ani",
+"Îi rămâne rezervat 1 an"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 29 alin. (3), p. 7",
+"expl": "",
+"gen": true
+},
+{
+"id": "R27",
+"q": "Indicativele radioamatorilor cu autorizații retrase la cerere nu pot fi atribuite altcuiva timp de:",
+"opts": [
+"Pot fi atribuite imediat",
+"1 an",
+"5 ani",
+"10 ani"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 33 alin. (5), p. 8",
+"expl": "",
+"gen": true
+},
+{
+"id": "R28",
+"q": "Un radioamator străin cu autorizație CEPT Novice poate opera în România:",
+"opts": [
+"Numai pe o stație de radioclub",
+"În baza autorizației emise în țara de origine",
+"Numai după un examen ANCOM",
+"Nu poate opera"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 26 alin. (1), p. 6",
+"expl": "",
+"gen": true
+},
+{
+"id": "R29",
+"q": "Ce indicativ folosește un radioamator cetățean străin care operează în România?",
+"opts": [
+"YO urmat de numărul autorizației",
+"Indicativul propriu, fără adăugiri",
+"YO / indicativul propriu",
+"Indicativul propriu / YO"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 28, p. 6",
+"expl": "",
+"gen": true
+},
+{
+"id": "R30",
+"q": "În lipsa unei echivalări în convenția de reciprocitate, ce clasă se consideră autorizația unui radioamator străin?",
+"opts": [
+"Clasa a II-a",
+"Clasa I-a",
+"Clasa a IV-a",
+"Clasa a III-a"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 27 alin. (1), p. 6",
+"expl": "",
+"gen": true
+},
+{
+"id": "R31",
+"q": "Ce clasă de autorizație trebuie să aibă ajutorul responsabilului de radioclub?",
+"opts": [
+"Clasa I-a, a II-a sau a III-a",
+"Orice clasă, inclusiv a IV-a",
+"Numai clasa a II-a",
+"Numai clasa I-a"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, art. 23 alin. (2) lit. c), p. 6",
+"expl": "",
+"gen": true
+},
+{
+"id": "R32",
+"q": "Care este puterea maximă la vârf de modulație pentru clasa a III-a în banda 3500–3800 kHz?",
+"opts": [
+"50 W",
+"400 W",
+"100 W",
+"200 W"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II, tabel, nr. crt. 6, p. 10",
+"expl": "",
+"gen": true
+},
+{
+"id": "R33",
+"q": "Care este puterea maximă la vârf de modulație pentru clasa a III-a în banda 144–146 MHz?",
+"opts": [
+"50 W",
+"30 W",
+"200 W",
+"100 W"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II, tabel, nr. crt. 19, p. 10",
+"expl": "",
+"gen": true
+},
+{
+"id": "R34",
+"q": "Care este puterea maximă la vârf de modulație pentru clasa a III-a în banda 438–440 MHz?",
+"opts": [
+"100 W",
+"50 W",
+"200 W",
+"30 W"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II, tabel, nr. crt. 24, p. 10",
+"expl": "",
+"gen": true
+},
+{
+"id": "R35",
+"q": "Care este puterea maximă pentru toate clasele în banda 70,0–70,3 MHz?",
+"opts": [
+"50 W",
+"100 W",
+"20 W",
+"1 W"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II, tabel, nr. crt. 18, p. 10",
+"expl": "",
+"gen": true
+},
+{
+"id": "R36",
+"q": "În benzile 135,7–137,8 kHz și 472–479 kHz, puterea maximă (1 W) se exprimă ca:",
+"opts": [
+"Putere de curent continuu la intrarea etajului final",
+"Putere aparent radiată (PAR)",
+"Putere la purtătoare",
+"Putere la vârf de modulație"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II pct. 2), p. 11",
+"expl": "",
+"gen": true
+},
+{
+"id": "R37",
+"q": "Cine poate solicita lucrul cu putere mărită de până la 1000 W în benzile HF?",
+"opts": [
+"Numai operatorii cu autorizație de clasa I-a, cu autorizare (sau notificare la concursuri)",
+"Toate clasele, în concursuri",
+"Orice radioamator, fără formalități",
+"Clasele I-a și a II-a"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. III pct. 1) lit. a), p. 11",
+"expl": "",
+"gen": true
+},
+{
+"id": "R38",
+"q": "Care este puterea maximă pentru clasa a III-a în banda 28000–29700 kHz?",
+"opts": [
+"200 W",
+"1000 W",
+"100 W",
+"50 W"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II, tabel, nr. crt. 16, p. 10",
+"expl": "",
+"gen": true
+},
+{
+"id": "R39",
+"q": "Conform definiției din anexă, lărgimea de bandă ocupată este banda în care se concentrează:",
+"opts": [
+"99% din puterea medie totală radiată",
+"90% din puterea de vârf",
+"50% din puterea medie",
+"100% din puterea la purtătoare"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. I pct. 3), p. 10",
+"expl": "",
+"gen": true
+},
+{
+"id": "R40",
+"q": "Ce este obligatoriu atunci când se fac reglaje la emițătorul stației?",
+"opts": [
+"Folosirea unei antene directive",
+"Utilizarea unei antene artificiale neradiante",
+"Lucrul cu putere maximă",
+"Anunțarea ANCOM"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 4, p. 13; Legea 356/2018, art. 4 alin. (2) lit. i)",
+"expl": "",
+"gen": true
+},
+{
+"id": "R41",
+"q": "Cu cine pot stabili legături radio radioamatorii?",
+"opts": [
+"Cu stațiile serviciului mobil terestru",
+"Cu orice stație, dacă nu se folosește putere mare",
+"Cu orice stație radio care răspunde",
+"Numai cu alți radioamatori și numai în benzile atribuite serviciului de amator"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 19, p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "R42",
+"q": "Este permisă criptarea (ascunderea semnificației) comunicațiilor între stațiile de amator?",
+"opts": [
+"Da, întotdeauna",
+"Da, numai în concursuri",
+"Da, cu acordul corespondentului",
+"Nu, cu excepția semnalelor de control dintre stațiile de comandă terestre și stațiile spațiale în serviciul de amator prin satelit"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 7¹, p. 13",
+"expl": "",
+"gen": true
+},
+{
+"id": "R43",
+"q": "Ce trebuie să cuprindă cel puțin jurnalul de trafic (când este obligatoriu)?",
+"opts": [
+"Numai frecvența și puterea",
+"Data și ora UTC, banda și indicativele operatorului inițiator și ale corespondentului",
+"Raportul RST și QTH-ul",
+"Numai numele corespondentului"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 23, p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "R44",
+"q": "Când este obligatorie consemnarea traficului în jurnalul de trafic?",
+"opts": [
+"Numai în benzile VHF",
+"Numai în concursuri",
+"Niciodată",
+"Când se operează o stație de radioclub sau o stație alta decât cea proprie"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 23, p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "R45",
+"q": "Care dintre frecvențele de mai jos este recomandată pentru comunicații de urgență?",
+"opts": [
+"145,500 MHz",
+"3,700 MHz",
+"433,500 MHz",
+"145,225 MHz"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. V pct. 3, p. 15",
+"expl": "",
+"gen": true
+},
+{
+"id": "R46",
+"q": "Care dintre frecvențele HF de mai jos este recomandată pentru comunicații de urgență?",
+"opts": [
+"3600 kHz",
+"14200 kHz",
+"7110 kHz",
+"7050 kHz"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. V pct. 3, p. 15",
+"expl": "",
+"gen": true
+},
+{
+"id": "R47",
+"q": "Ce act stabilește nivelurile de câmp electromagnetic pe care trebuie să le respecte radioamatorii?",
+"opts": [
+"Regulamentul IARU",
+"Legea 356/2018",
+"Decizia ANCOM 311/2016",
+"Ordinul ministrului sănătății publice nr. 1193/2006"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 25, p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "R48",
+"q": "Ce document UIT trebuie respectat privind emisiile neesențiale?",
+"opts": [
+"Recomandarea CEPT T/R 61-01",
+"Articolul 25 din Constituție",
+"Apendicele 14",
+"Apendicele 3 din Regulamentul Radiocomunicațiilor UIT"
+],
+"ans": 3,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 26, p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "R49",
+"q": "Care dintre măsurile de mai jos este enumerată pentru eliminarea interferențelor prejudiciabile?",
+"opts": [
+"Mărirea puterii de emisie",
+"Reducerea puterii de emisie",
+"Mutarea pe o frecvență din afara benzilor de amator",
+"Folosirea unui amplificator liniar"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 27, p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "R50",
+"q": "Cum se clasifică stațiile de radioamator după amplasament?",
+"opts": [
+"Fixe, mobile și portabile",
+"Primare și secundare",
+"Individuale și de radioclub",
+"HF și VHF"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 1, p. 13",
+"expl": "",
+"gen": true
+},
+{
+"id": "R51",
+"q": "Ce trebuie să fie persoana care deține o stație radio pe care o folosește sau o pune la dispoziția altora?",
+"opts": [
+"Radioamator",
+"Inginer electronist",
+"Persoană juridică",
+"Membru al unui radioclub"
+],
+"ans": 0,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. IV pct. 16, p. 14",
+"expl": "",
+"gen": true
+},
+{
+"id": "R52",
+"q": "Conform Legii 356/2018, scopul serviciului de amator este:",
+"opts": [
+"Radiodifuziunea pentru public",
+"Autoinstruirea, intercomunicarea și investigațiile tehnice, fără interes pecuniar",
+"Comunicații pentru firme de transport",
+"Comunicații comerciale de scurtă distanță"
+],
+"ans": 1,
+"src": "Legea 356/2018, art. 2 alin. (1) lit. g)",
+"expl": "",
+"gen": true
+},
+{
+"id": "R53",
+"q": "Ce instituție exercită supravegherea și controlul în serviciul de amator?",
+"opts": [
+"Federația Română de Radioamatorism",
+"Ministerul Apărării Naționale",
+"ANCOM",
+"Poliția"
+],
+"ans": 2,
+"src": "Legea 356/2018, art. 5",
+"expl": "",
+"gen": true
+},
+{
+"id": "R54",
+"q": "Cât timp trebuie păstrată copia audio a traficului, conform Legii 356/2018?",
+"opts": [
+"Cinci ani",
+"Un an",
+"O lună",
+"Nu este necesară"
+],
+"ans": 1,
+"src": "Legea 356/2018, art. 4 alin. (2) lit. g)",
+"expl": "",
+"gen": true
+},
+{
+"id": "R55",
+"q": "Ce conținut este interzis în transmisiile de radioamator?",
+"opts": [
+"Informații despre condițiile de propagare",
+"Informații fără legătură cu activitatea de radioamator, cu caracter comercial sau cu expresii indecente/insultătoare",
+"Detalii despre echipamentul folosit",
+"Rapoartele RST"
+],
+"ans": 1,
+"src": "Legea 356/2018, art. 4 alin. (2) lit. c)",
+"expl": "",
+"gen": true
+},
+{
+"id": "R56",
+"q": "Poate un radioamator să folosească o stație radio fără acordul scris al deținătorului acesteia?",
+"opts": [
+"Nu",
+"Da, numai în concursuri",
+"Da, dacă are clasa I-a",
+"Da, oricând"
+],
+"ans": 0,
+"src": "Legea 356/2018, art. 4 alin. (2) lit. f)",
+"expl": "",
+"gen": true
+},
+{
+"id": "R57",
+"q": "Cu ce amendă se sancționează operarea unei stații în afara benzilor atribuite serviciului de amator?",
+"opts": [
+"De la 500 lei la 1.000 lei",
+"De la 100 lei la 500 lei",
+"De la 10.000 lei la 20.000 lei",
+"De la 2.500 lei la 7.000 lei"
+],
+"ans": 3,
+"src": "Legea 356/2018, art. 6 lit. b) și art. 9 alin. (1) lit. b)",
+"expl": "",
+"gen": true
+},
+{
+"id": "R58",
+"q": "Ce trebuie să facă un radioamator care recepționează accidental mesaje ale altor servicii de radiocomunicații?",
+"opts": [
+"Să le retransmită în banda de amator",
+"Să nu divulge existența sau conținutul lor și să nu le folosească (cu excepția urgențelor sau altor interese publice)",
+"Să răspundă stației respective",
+"Să le publice pe internet"
+],
+"ans": 1,
+"src": "Legea 356/2018, art. 4 alin. (2) lit. d)",
+"expl": "",
+"gen": true
+},
+{
+"id": "R59",
+"q": "Banda 1830–1850 kHz are, conform tabelului din anexă, statutul serviciului de amator:",
+"opts": [
+"Secundar",
+"Interzis amatorilor",
+"Primar",
+"Numai pentru clasa I-a"
+],
+"ans": 2,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II, tabel, nr. crt. 4, p. 10",
+"expl": "",
+"gen": true
+},
+{
+"id": "R60",
+"q": "Care este puterea maximă pentru clasa a III-a în banda 1240–1300 MHz?",
+"opts": [
+"100 W",
+"50 W",
+"30 W",
+"200 W"
+],
+"ans": 1,
+"src": "Decizia ANCOM 245/2017, versiune consolidată 31.03.2022, Anexa, cap. II, tabel, nr. crt. 25, p. 10",
+"expl": "",
+"gen": true
+}
+]
+}
