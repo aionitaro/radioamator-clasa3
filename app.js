@@ -38,7 +38,7 @@ function viewHome(){
     html+='<a class="card" style="text-decoration:none;color:inherit" href="#proba-'+p.key+'"><h3>'+esc(p.name)+'</h3>'+
       '<div class="small muted">La examen: '+p.exam+' întrebări, minimum '+p.pass+' corecte</div>'+
       (p.questions.length?bar(pr):'<div class="note small">Nu există încă o bancă de întrebări pentru această probă.</div>')+
-      (p.questions.length&&p.questions[0].gen?'<span class="pill gen">întrebări generate din textul oficial</span>':'')+
+      (p.questions.length&&p.questions[0].gen?'<span class="pill gen">⚠ neoficiale · generate din textul oficial</span>':'')+
       (p.key==='rt'?'<span class="pill">banca oficială ANCOM, dificultate A și B</span>':'')+'</a>';
   });
   html+='</div>';
@@ -73,7 +73,7 @@ function viewProbe(k){
 function wrongList(p){return p.questions.filter(function(q){var s=stat(p,q);return s&&!s.last;});}
 
 function qHTML(p,q,num,mode){
-  var meta='<div class="meta"><span class="pill">'+esc(p.name)+'</span><span class="pill">'+esc(q.t)+(q.s&&q.s.toLowerCase()!==q.t.replace(/^\d+\.\s*/,'').toLowerCase()?' · '+esc(q.s):'')+'</span>'+(q.gen?'<span class="pill gen">generată din text oficial</span>':'<span class="pill">cod '+esc(q.id)+'</span>')+'</div>';
+  var meta='<div class="meta"><span class="pill">'+esc(p.name)+'</span><span class="pill">'+esc(q.t)+(q.s&&q.s.toLowerCase()!==q.t.replace(/^\d+\.\s*/,'').toLowerCase()?' · '+esc(q.s):'')+'</span>'+(q.gen?'<span class="pill gen">⚠ neoficială · generată din text oficial</span>':'<span class="pill">cod '+esc(q.id)+'</span>')+'</div>';
   var h='<div class="q" data-id="'+esc(q.id)+'">'+meta+'<div class="text">'+(num?num+'. ':'')+esc(q.q)+'</div>';
   (q.img||[]).forEach(function(src){h+='<img loading="lazy" src="data/'+esc(src)+'" alt="Figura din banca de întrebări pentru '+esc(q.id)+'">';});
   q.o.forEach(function(o,i){h+='<button class="opt" data-i="'+i+'"><span class="n">'+(i+1)+')</span><span>'+esc(o)+'</span></button>';});
