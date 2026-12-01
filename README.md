@@ -8,7 +8,9 @@ sau pune folderul pe orice hosting static (de ex. GitHub Pages).
   - `rt` Electronică și radiotehnică: 342 întrebări A+B din lista ANCOM 09.02.2017 (cod, pagină).
   - `op` Reguli și proceduri de operare: 58 întrebări GENERATE din texte oficiale (sursa la fiecare).
   - `rg` Reglementări: 60 întrebări GENERATE din Decizia ANCOM 245/2017 și Legea 356/2018.
-  - `pm` Protecția muncii: goală (nu există sursă oficială în proiect).
+  - `pm` Protecția muncii: 46 întrebări GENERATE din „Ghid de protecția muncii pentru radioamatori” (radioclub YO3HEY,
+    nu e document ANCOM), pe temele programei CEPT Novice cap. 10; la primul ajutor se indică și ghidurile ERC 2021.
+    Întrebările și explicațiile sunt în `tools/explicatii/pm_e.py`.
 - `data/img/` – figurile decupate din PDF-ul ANCOM.
 - `data/radiotehnica.json`, `data/generate.json` – întrebările brute (fără explicații).
 - `tools/parse.py` – extrage întrebările din PDF (pymupdf). `tools/gen.py` – întrebările generate.

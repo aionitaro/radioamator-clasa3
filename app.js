@@ -38,7 +38,7 @@ function viewHome(){
     html+='<a class="card" style="text-decoration:none;color:inherit" href="#proba-'+p.key+'"><h3>'+esc(p.name)+'</h3>'+
       '<div class="small muted">La examen: '+p.exam+' întrebări, minimum '+p.pass+' corecte</div>'+
       (p.questions.length?bar(pr):'<div class="note small">Nu există încă o bancă de întrebări pentru această probă.</div>')+
-      (p.questions.length&&p.questions[0].gen?'<span class="pill gen">⚠ neoficiale · generate din textul oficial</span>':'')+
+      (p.questions.length&&p.questions[0].gen?'<span class="pill gen">⚠ neoficiale · '+(p.key==='pm'?'generate din ghidul YO3HEY':'generate din textul oficial')+'</span>':'')+
       (p.key==='rt'?'<span class="pill">banca oficială ANCOM, dificultate A și B</span>':'')+'</a>';
   });
   html+='</div>';
@@ -60,7 +60,8 @@ function viewProbe(k){
     app.innerHTML=html+'<div class="note">Nu am găsit o listă oficială de întrebări pentru această probă în materialele proiectului. Programa CEPT Novice (cap. 10) cere: corpul uman și șocul electric, rețeaua de alimentare (fază, nul, împământare, siguranțe), tensiuni înalte și condensatoare încărcate, trăsnete și împământarea echipamentelor. Întrebările se pot adăuga în <code>data/bank.js</code> când există o sursă.</div>';
     return;
   }
-  if(p.questions[0].gen) html+='<div class="note">Întrebările din această probă <b>nu</b> provin dintr-o bancă oficială. Sunt formulate de mine din textul documentelor oficiale; fiecare are trimitere la articolul și pagina sursei. Verifică sursa când ai dubii.</div>';
+  if(p.key==='pm') html+='<div class="note">Întrebările din această probă <b>nu</b> provin dintr-o bancă oficială. Sunt formulate de mine după „Ghidul de protecția muncii pentru radioamatori” publicat de radioclubul YO3HEY, care <b>nu</b> este un document ANCOM. Temele corespund programei CEPT Novice, cap. 10. Ghidul are câteva valori de prim ajutor depășite; acolo explicația dă și recomandarea actuală (ERC 2021).</div>';
+  else if(p.questions[0].gen) html+='<div class="note">Întrebările din această probă <b>nu</b> provin dintr-o bancă oficială. Sunt formulate de mine din textul documentelor oficiale; fiecare are trimitere la articolul și pagina sursei. Verifică sursa când ai dubii.</div>';
   var all=progressOf(p);
   html+=bar(all)+'<div class="row" style="margin:12px 0">'+
     '<a class="btn" href="#exersa-'+k+'-all">Toate ('+p.questions.length+')</a>'+
@@ -73,7 +74,7 @@ function viewProbe(k){
 function wrongList(p){return p.questions.filter(function(q){var s=stat(p,q);return s&&!s.last;});}
 
 function qHTML(p,q,num,mode){
-  var meta='<div class="meta"><span class="pill">'+esc(p.name)+'</span><span class="pill">'+esc(q.t)+(q.s&&q.s.toLowerCase()!==q.t.replace(/^\d+\.\s*/,'').toLowerCase()?' · '+esc(q.s):'')+'</span>'+(q.gen?'<span class="pill gen">⚠ neoficială · generată din text oficial</span>':'<span class="pill">cod '+esc(q.id)+'</span>')+'</div>';
+  var meta='<div class="meta"><span class="pill">'+esc(p.name)+'</span><span class="pill">'+esc(q.t)+(q.s&&q.s.toLowerCase()!==q.t.replace(/^\d+\.\s*/,'').toLowerCase()?' · '+esc(q.s):'')+'</span>'+(q.gen?'<span class="pill gen">⚠ neoficială · '+(p.key==='pm'?'generată din ghidul YO3HEY':'generată din text oficial')+'</span>':'<span class="pill">cod '+esc(q.id)+'</span>')+'</div>';
   var h='<div class="q" data-id="'+esc(q.id)+'">'+meta+'<div class="text">'+(num?num+'. ':'')+esc(q.q)+'</div>';
   (q.img||[]).forEach(function(src){h+='<img loading="lazy" src="data/'+esc(src)+'" alt="Figura din banca de întrebări pentru '+esc(q.id)+'">';});
   q.o.forEach(function(o,i){h+='<button class="opt" data-i="'+i+'"><span class="n">'+(i+1)+')</span><span>'+esc(o)+'</span></button>';});
@@ -131,7 +132,7 @@ function viewExamStart(){
   html+='</table>';
   var missing=B.probes.filter(function(p){return p.questions.length<p.exam;});
   if(missing.length)html+='<div class="note">Probele fără întrebări suficiente ('+missing.map(function(p){return esc(p.name);}).join(', ')+') nu intră în simulare, deci rezultatul final va fi marcat „incomplet”.</div>';
-  html+='<div class="note">Atenție: la probele de proceduri și reglementări întrebările sunt generate de mine din textele oficiale, nu sunt subiectele reale de examen.</div><p><button class="btn" id="go">Începe examenul</button></p>';
+  html+='<div class="note">Atenție: la probele de protecția muncii, proceduri și reglementări întrebările sunt generate de mine (din ghidul YO3HEY, respectiv din textele oficiale), nu sunt subiectele reale de examen.</div><p><button class="btn" id="go">Începe examenul</button></p>';
   app.innerHTML=html;
   document.getElementById('go').onclick=startExam;
 }
@@ -166,7 +167,7 @@ function finishExam(){
     html+='<div class="card '+(pass?'pass':'fail')+'"><h3>'+esc(pt.p.name)+'</h3><div class="big">'+ok+' / '+pt.qs.length+'</div><span class="pill '+(pass?'ok':'bad')+'">'+(pass?'Promovat':'Nepromovat')+' (minim '+pt.p.pass+')</span></div>';
   });
   html+='</div>';
-  html+='<div class="card"><b>Rezultat final: '+(allPass?(incomplete?'probele disponibile promovate, dar rezultat incomplet (lipsește protecția muncii)':'ADMIS'):'RESPINS la această simulare')+'</b><div class="small muted">Pentru „admis” trebuie promovate toate probele (Decizia ANCOM 245/2017, art. 13 alin. (1), p. 3).</div></div>';
+  html+='<div class="card"><b>Rezultat final: '+(allPass?(incomplete?'probele disponibile promovate, dar rezultat incomplet (lipsesc întrebări la unele probe)':'ADMIS'):'RESPINS la această simulare')+'</b><div class="small muted">Pentru „admis” trebuie promovate toate probele (Decizia ANCOM 245/2017, art. 13 alin. (1), p. 3).</div></div>';
   S.exams.push({t:EXAM.t,r:r});save();
   html+='<h2>Greșelile tale</h2>';var any=false;
   EXAM.parts.forEach(function(pt){pt.qs.forEach(function(q,i){if(pt.ans[i]!==q.a){any=true;html+=reviewHTML(pt.p,q,pt.ans[i]);}});});
@@ -200,7 +201,7 @@ function viewAbout(){
   '<li><b>Electronică și radiotehnică</b>: '+c.rt+' întrebări din „Listă de subiecte … proba de electronică şi radiotehnică” (ANCOM, 09.02.2017), doar gradele de dificultate A și B, singurele valabile pentru clasa a III-a (pag. 2 a listei). Răspunsul corect este cel marcat cu „@” în listă. Figurile sunt decupate din PDF.</li>'+
   '<li><b>Reguli și proceduri de operare</b>: '+c.op+' întrebări <i>generate</i> din „Proceduri recomandate în traficul de radioamator”, din Programa CEPT Novice (cap. B: alfabet fonetic, cod Q, prescurtări) și din Decizia ANCOM 245/2017 (indicative, anexa cap. IV).</li>'+
   '<li><b>Reglementări</b>: '+c.rg+' întrebări <i>generate</i> din Decizia ANCOM 245/2017 (versiune consolidată neoficial 31.03.2022) și Legea 356/2018.</li>'+
-  '<li><b>Protecția muncii</b>: nu există încă întrebări, pentru că nu am o sursă oficială în materialele proiectului.</li>'+
+  '<li><b>Protecția muncii</b>: '+c.pm+' întrebări <i>generate</i> din „Ghid de protecția muncii pentru radioamatori” (radioclubul YO3HEY, yo3hey.ro). Ghidul <b>nu</b> este un document ANCOM; temele lui corespund programei CEPT Novice, cap. 10 (corpul uman, rețeaua de alimentare, pericole, trăsnete). Decizia ANCOM 245/2017 stabilește doar structura probei (10 întrebări, admis la 7), nu conținutul. Textul ghidului nu are numere de pagină, așa că trimiterile sunt la capitol și secțiune. La primul ajutor, unde ghidul dă valori vechi, explicația indică ghidurile ERC 2021; o întrebare (M45) este luată direct din ERC 2021.</li>'+
   '<li><b>Explicații</b>: fiecare întrebare are o explicație pentru începători (noțiunea de bază, de ce răspunsul e corect, calculul pas cu pas). Explicațiile sunt scrise de Claude, nu de ANCOM. La radiotehnică se bazează pe formulele standard (legea lui Ohm, P = U·I, f = 1/T etc.), iar la proceduri și reglementări pe articolele citate. Unde am interpretat o figură, scrie explicit.</li></ul>'+
   '<h2>Limite cunoscute</h2><ul>'+
   '<li>Întrebările generate nu sunt subiectele reale de examen. Ele acoperă doar ce scrie în documentele de mai sus.</li>'+
